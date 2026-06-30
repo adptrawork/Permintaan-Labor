@@ -6,6 +6,8 @@
 
 <head>
 	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+	<link href="custom-pa.css" rel="stylesheet">
 	<style type="text/css">
 		.swal-icon--error {
 			border-color: #f27474;
@@ -1047,6 +1049,7 @@
 			}
 		}
 	</style>
+
 </head>
 
 <body onload="showTime(0);">
@@ -1218,1559 +1221,1592 @@
 				// });
 			}
 		</script>
-		<h1 class="judul"><a href="http://192.168.8.4/pelaksanaan_pelayanan/laboratorium-new">Permintaan Pemeriksaan
-				Laboratorium</a></h1>
+		<h1 class="judul">
+			<a href="http://192.168.8.4/pelaksanaan_pelayanan/laboratorium-new">Permintaan Pemeriksaan
+				Laboratorium</a>
+</h1>
+		
 		<form id="form_pemeriksaan" method="post" onsubmit="">
-			<div class="data-input" style="width:90%">
+			<div class="data-input">
 				<fieldset>
 					<legend>Form Pemeriksaan Lab</legend>
-					<table width="100%">
-						<tbody>
-							<tr>
-								<td width="">
-									<input type="hidden" name="nolab" id="nolab" value="162877" maxlength="11">
+					<div class="form-grid">
+						<div class="form-col">
+							<input type="hidden" name="nolab" id="nolab" value="162877" maxlength="11">
+							<input type="hidden" name="norm" id="norm" maxlength="11" readonly="readonly" value="4779">
+							<input type="hidden" name="id_billing" id="id_billing" maxlength="11" value="279384">
+							<input type="hidden" name="id_visit" id="id_visit" maxlength="11" value="162581">
 
-									<label for="norm">No. RM</label>
-									<span style="font-size: 12px;padding-top: 5px;"> 00004779</span>
-									<input type="hidden" name="norm" id="norm" maxlength="11" readonly="readonly"
-										value="4779">
-									<input type="hidden" name="id_billing" id="id_billing" maxlength="11"
-										value="279384">
-									<input type="hidden" name="id_visit" id="id_visit" maxlength="11" value="162581">
+							<label for="norm">No. RM</label>
+							<span> 00004779</span>
 
-									<label for="pasien">Nama Pasien</label>
-									<span style="font-size: 12px;padding-top: 5px;">PASIEN TEST ANTROL BPJS SIMRS</span>
-									<input type="hidden" name="pasien" id="pasien" maxlength="11"
-										value="PASIEN TEST ANTROL BPJS SIMRS">
+							<label for="pasien">Nama Pasien</label>
+							<span>PASIEN TEST ANTROL BPJS SIMRS</span>
+							<input type="hidden" name="pasien" id="pasien" maxlength="11" value="PASIEN TEST ANTROL BPJS SIMRS">
 
-									<label for="umur">Umur</label><span style="font-size: 12px;padding-top: 5px;"
-										id="umur">78 Tahun 5 Bulan 7 Hari</span>
-									<label for="jk">Jenis Kelamin</label><span style="font-size: 12px;padding-top: 5px;"
-										id="kelamin">Wanita</span>
-									<label for="bed">Bed</label><span style="font-size: 12px;padding-top: 5px;"
-										id="bed">Vip 7.1 VIP Semua</span>
-									<label for="dokter">Dokter DPJP</label><span
-										style="font-size: 12px;padding-top: 5px;" id="dokter">DOKTER TESTING BAE</span>
-									<label>Tanggal Pengajuan</label>
-									<input type="text" name="tgl_pengajuan" id="tgl_pengajuan"
-										value="30/06/2026 10:20:47" class="hasDatepicker">
-								</td>
-								<td width="10%">
+							<label for="umur">Umur</label><span id="umur">78 Tahun 5 Bulan 7 Hari</span>
+							<label for="jk">Jenis Kelamin</label><span id="kelamin">Wanita</span>
+							<label for="bed">Bed</label><span id="bed">Vip 7.1 VIP Semua</span>
+							<label for="dokter">Dokter DPJP</label><span id="dokter">DOKTER TESTING BAE</span>
+							<label>Tanggal Pengajuan</label>
+							<input type="text" name="tgl_pengajuan" id="tgl_pengajuan" value="30/06/2026 10:20:47" class="hasDatepicker form-control">
+						</div>
+						<div class="form-col">
+							<label for="alamat">Alamat</label>
+							<span id="alamat">JLN BUNTU Agung Koto Iman Danau Kerinci<br> KAB. KERINCI</span>
+							<label for="alamat">Asuransi</label>
+							<span id="asuransi">
+								<ol class="asuransi-list">
+									<li>BPJS Kesehatan</li>
+								</ol>
+							</span>
 
-								</td>
-								<td>
-									<label for="alamat">Alamat</label><span style="font-size: 12px;padding-top: 5px;"
-										id="alamat">JLN BUNTU Agung Koto Iman Danau Kerinci<br> KAB. KERINCI</span>
-									<label for="alamat">Asuransi</label><span style="font-size: 12px;padding-top: 5px;"
-										id="asuransi">
-										<ol style="margin-left:0;padding-left:14px;">
-											<li style="font-size:12px;padding-bottom:2px">BPJS Kesehatan</li>
-										</ol>
-									</span>
-
-									<fieldset class="field-group">
-										<label for="jenis">Dokter Pengirim *</label>
-										<input type="radio" class="noupper" name="jenis_dokter_pengirim" value="DALAM"
-											checked="checked"> &nbsp;Dalam RS &nbsp;&nbsp;
-										<input type="radio" class="noupper" name="jenis_dokter_pengirim"
-											value="LUAR">&nbsp;Luar RS
-									</fieldset>
-									<div id="dalam">
-										<label>Dokter Dalam RS</label>
-										<input type="text" id="namadokter" value="DOKTER TESTING BAE"
-											class="noupper ac_inputs" autocomplete="off">
-										<input type="hidden" id="idDokter" value="2309907" name="idDokter">
-									</div>
-									<div id="luar" style="display:none">
-										<label>Dokter Luar</label>
-										<input type="text" name="namadokterluar" value="">
-									</div>
-									<label>Jenis Pemeriksaan</label>
-									<select name="pemeriksaan">
-										<!-- <option value="">--Pilih--</option> -->
-										<option value="R">Rutin</option>
-										<option value="U">Cito</option>
-									</select>
-									<label for="">Unit Tujuan</label>
-									<select name="tujuan" id="tujuan">
-										<option value="4008">LABORATORIUM</option>
-									</select>
-								</td>
-							</tr>
-						</tbody>
-					</table>
+							<fieldset class="field-group">
+								<label for="jenis">Dokter Pengirim *</label>
+								<input type="radio" class="noupper" name="jenis_dokter_pengirim" value="DALAM" checked="checked"> &nbsp;Dalam RS &nbsp;&nbsp;
+								<input type="radio" class="noupper" name="jenis_dokter_pengirim" value="LUAR">&nbsp;Luar RS
+							</fieldset>
+							<div id="dalam">
+								<label>Dokter Dalam RS</label>
+								<input type="text" id="namadokter" value="DOKTER TESTING BAE" class="noupper ac_inputs form-control" autocomplete="off">
+								<input type="hidden" id="idDokter" value="2309907" name="idDokter">
+							</div>
+							<div id="luar">
+								<label>Dokter Luar</label>
+								<input type="text" name="namadokterluar" value="" class="form-control">
+							</div>
+							<label>Jenis Pemeriksaan</label>
+							<select name="pemeriksaan" class="form-select">
+								<option value="R">Rutin</option>
+								<option value="U">Cito</option>
+							</select>
+							<label for="">Unit Tujuan</label>
+							<select name="tujuan" id="tujuan" class="form-select">
+								<option value="4008">LABORATORIUM</option>
+							</select>
+						</div>
+					</div>
 				</fieldset>
-				<style>
-					.body {
-						width: 100%;
-						display: table;
-					}
-
-					.card {
-						box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
-						transition: 0.3s;
-						width: 20%;
-						height: auto;
-						border-radius: 5px;
-						float: left;
-						position: relative;
-						margin: 1%;
-					}
-
-					.card:hover {
-						box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
-					}
-
-					img {
-						border-radius: 5px 5px 0 0;
-					}
-
-					.container {
-						padding: 2px 16px;
-					}
-
-
-					/* Style the buttons that are used to open and close the accordion panel */
-					.accordion {
-						background-color: cadetblue;
-						color: #444;
-					}
-
-					/* Add a background color to the button if it is clicked on (add the .active class with JS), and when you move the mouse over it (hover) */
-					.active,
-					.accordion:hover {
-						background-color: #ccc;
-					}
-
-					/* Style the accordion panel. Note: hidden by default */
-					.panel {
-						padding: 18px;
-						background-color: white;
-						display: none;
-						overflow: hidden;
-						/*height: 400px;*/
-						overflow-y: auto;
-					}
-
-					.pa-field-inactive {
-						opacity: 0.45;
-						pointer-events: none;
-						transition: opacity 0.25s;
-					}
-
-					.container-pa {
-						width: 100%;
-					}
-					.card-pa {
-						margin-top: 18px;
-						background: #fff;
-						border: 1px solid #d8d8d8;
-						border-radius: 4px;
-					}
-
-					.card-pa-header {
-						background: #f7f7f7;
-						border-bottom: 1px solid #ddd;
-						padding: 10px 15px;
-						font-size: 14px;
-						font-weight: 700;
-						color: #444;
-						display: flex;
-						align-items: center;
-						gap: 8px;
-					}
-
-					.card-pa-badge {
-						display: inline-block;
-						background: #6c8eb0;
-						color: #fff;
-						font-size: 10px;
-						font-weight: 700;
-						padding: 2px 8px;
-						border-radius: 10px;
-						margin-left: auto;
-					}
-
-					.card-pa-body {
-						padding: 18px;
-						background: #fafbfd;
-					}
-
-					.pa-notice {
-						font-size: 12px;
-						color: #6a7a8a;
-						background: #eef2f7;
-						border: 1px solid #dde3ec;
-						border-radius: 3px;
-						padding: 10px 12px;
-						margin-bottom: 18px;
-						line-height: 1.5;
-					}
-
-					.pa-section-title {
-						font-size: 12px;
-						font-weight: 700;
-						color: #5a6a7a;
-						letter-spacing: 0.5px;
-						margin-bottom: 14px;
-						padding-bottom: 6px;
-						border-bottom: 1px solid #d4dae3;
-					}
-
-					.pa-subtle {
-						font-weight: 400;
-						font-size: 11px;
-						color: #8a9aaa;
-					}
-
-					.pa-block-title {
-						font-size: 13px;
-						font-weight: 700;
-						color: #444;
-						display: block;
-						margin-bottom: 10px;
-					}
-
-					.pa-cg-v {
-						display: flex;
-						flex-direction: column;
-						gap: 6px;
-					}
-
-					.pa-cg-v label {
-						display: inline-flex;
-						align-items: center;
-						gap: 6px;
-						font-size: 13px;
-						font-weight: 400;
-						color: #444;
-						cursor: pointer;
-					}
-
-					.pa-cg-v input[type="checkbox"] {
-						width: 14px;
-						height: 14px;
-						margin: 0;
-						cursor: pointer;
-					}
-
-					.pa-radio-bar {
-						margin: 8px 0;
-					}
-
-					.pa-badge-sm {
-						display: inline-block;
-						background: #6c8eb0;
-						color: #fff;
-						font-size: 10px;
-						font-weight: 700;
-						padding: 1px 8px;
-						border-radius: 9px;
-						margin-left: 6px;
-						letter-spacing: 0.3px;
-					}
-
-					.pa-admin-row {
-						margin-bottom: 4px;
-					}
-
-					.pa-ob-row .pa-col-1 {
-						flex: 0 0 10%;
-						max-width: 10%;
-					}
-
-					.pa-hf-row {
-						margin-top: 6px;
-					}
-
-					.card-pa-body .pa-label {
-						display: block;
-						font-size: 12px;
-						font-weight: 600;
-						color: #555;
-						margin-bottom: 5px;
-					}
-
-					.card-pa-body .pa-req {
-						color: #c9302c;
-						font-weight: 700;
-					}
-
-					.card-pa-body input[type="text"],
-					.card-pa-body input[type="date"],
-					.card-pa-body input[type="number"],
-					.card-pa-body select,
-					.card-pa-body textarea {
-						width: 100%;
-						border: 1px solid #ccc;
-						border-radius: 3px;
-						padding: 7px 8px;
-						font-size: 13px;
-						color: #333;
-						background: #fff;
-						font-family: inherit;
-						box-sizing: border-box;
-					}
-
-					.card-pa-body input:focus,
-					.card-pa-body select:focus,
-					.card-pa-body textarea:focus {
-						border-color: #6c8eb0;
-						outline: none;
-					}
-
-					.card-pa-body textarea {
-						resize: vertical;
-						min-height: 70px;
-					}
-
-					.pa-divider {
-						border: none;
-						border-top: 1px solid #e0e0e0;
-						margin: 16px 0;
-					}
-
-					.pa-row {
-						display: flex;
-						flex-wrap: wrap;
-						margin: 0 -8px;
-					}
-
-					.pa-row>.pa-col {
-						padding: 0 8px;
-						box-sizing: border-box;
-						flex: 1 1;
-						min-width: 0;
-					}
-
-					.pa-col-2 {
-						flex: 0 0 16.666%;
-						max-width: 16.666%;
-					}
-
-					.pa-col-3 {
-						flex: 0 0 25%;
-						max-width: 25%;
-					}
-
-					.pa-col-4 {
-						flex: 0 0 33.333%;
-						max-width: 33.333%;
-					}
-
-					.pa-col-6 {
-						flex: 0 0 50%;
-						max-width: 50%;
-					}
-
-					.pa-cg {
-						display: flex;
-						flex-wrap: wrap;
-						gap: 4px 18px;
-						margin-top: 10px;
-					}
-
-					.pa-cg label {
-						display: inline-flex;
-						align-items: center;
-						gap: 5px;
-						font-size: 13px;
-						font-weight: 400;
-						color: #444;
-						cursor: pointer;
-						white-space: nowrap;
-					}
-
-					.pa-cg input[type="checkbox"] {
-						width: 14px;
-						height: 14px;
-						margin: 0;
-						cursor: pointer;
-					}
-
-					.card-pa-body strong {
-						font-size: 13px;
-						font-weight: 700;
-						color: #444;
-					}
-
-					.pa-ri {
-						display: inline-flex;
-						align-items: center;
-						gap: 5px;
-						font-size: 13px;
-						font-weight: 400;
-						color: #444;
-						cursor: pointer;
-						margin-right: 14px;
-					}
-
-					.pa-ri input[type="radio"] {
-						width: 14px;
-						height: 14px;
-						margin: 0;
-						cursor: pointer;
-					}
-
-					.card-pa-body .pa-hf {
-						margin-top: 8px;
-					}
-
-					@media (max-width: 768px) {
-
-						.pa-col-2,
-						.pa-col-3,
-						.pa-col-4,
-						.pa-col-6 {
-							flex: 0 0 100%;
-							max-width: 100%;
-							margin-bottom: 10px;
-						}
-					}
-				</style>
 				<i>* klik salah satu untuk memilih pemeriksaan</i>
-				<br>
-				<div class="card accordion">
-					<center onclick="hideAndSeek(&#39;Demo1333&#39;)">
-						<h4 style="margin: 5px;"><b>BANK DARAH </b></h4>
-					</center>
-					<div class="panel" id="Demo1333" style="display: none;">
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll371615190"
-							name="id_pemeriksaan[1333][371]" value="371" onclick="paketPemeriksaan(371615190);"> Kantong
-						Darah PMI<i> (Rp. 480.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll372615197"
-							name="id_pemeriksaan[1333][372]" value="372" onclick="paketPemeriksaan(372615197);">
-						Crossmatch PMI<i> (Rp. 100.000)</i><br>
-					</div>
-				</div>
-				<div class="card accordion">
-					<center onclick="hideAndSeek(&#39;Demo1315&#39;)">
-						<h4 style="margin: 5px;"><b>BAKTERIOLOGI </b></h4>
-					</center>
-					<div class="panel" id="Demo1315" style="display: none;">
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll102606678"
-							name="id_pemeriksaan[1315][102]" value="102" onclick="paketPemeriksaan(102606678);"> BTA<i>
-							(Rp. 27.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll99606675" name="id_pemeriksaan[1315][99]"
-							value="99" onclick="paketPemeriksaan(99606675);"> COVID PCR<i> (Rp. 300.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll104606680"
-							name="id_pemeriksaan[1315][104]" value="104" onclick="paketPemeriksaan(104606680);">
-						Identifikasi dan Resistensi Aerob<i> (Rp. 440.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll103606679"
-							name="id_pemeriksaan[1315][103]" value="103" onclick="paketPemeriksaan(103606679);">
-						Identifikasi dan Resistensi Anaerob<i> (Rp. 660.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll105606681"
-							name="id_pemeriksaan[1315][105]" value="105" onclick="paketPemeriksaan(105606681);"> Kultur
-						Jamur<i> (Rp. 165.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll106606682"
-							name="id_pemeriksaan[1315][106]" value="106" onclick="paketPemeriksaan(106606682);"> Kultur
-						Thypoid (Feces)<i> (Rp. 165.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll107606683"
-							name="id_pemeriksaan[1315][107]" value="107" onclick="paketPemeriksaan(107606683);"> Media
-						BHI Brouth<i> (Rp. 13.750)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll108606684"
-							name="id_pemeriksaan[1315][108]" value="108" onclick="paketPemeriksaan(108606684);"> Media
-						Bactec<i> (Rp. 132.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll98606674" name="id_pemeriksaan[1315][98]"
-							value="98" onclick="paketPemeriksaan(98606674);"> Pemeriksaan gen exspet (TCM)<i> (Rp.
-							0)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll101606677"
-							name="id_pemeriksaan[1315][101]" value="101" onclick="paketPemeriksaan(101606677);">
-						Pewarnaan GRAM<i> (Rp. 115.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll100606676"
-							name="id_pemeriksaan[1315][100]" value="100" onclick="paketPemeriksaan(100606676);"> TCM
-						COVID<i> (Rp. 300.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll386618024"
-							name="id_pemeriksaan[1315][386]" value="386" onclick="paketPemeriksaan(386618024);"> Swab
-						Pertusis (Ruj. Luar)<i>Semua (Rp. 0)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll376615231"
-							name="id_pemeriksaan[1315][376]" value="376" onclick="paketPemeriksaan(376615231);"> Kultur
-						Dahak (Ruj.Luar)<i> (Rp. 300.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll375615230"
-							name="id_pemeriksaan[1315][375]" value="375" onclick="paketPemeriksaan(375615230);"> Kultur
-						Jaringan (Ruj.Luar)<i> (Rp. 300.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll374615229"
-							name="id_pemeriksaan[1315][374]" value="374" onclick="paketPemeriksaan(374615229);"> Kultur
-						Urine (Ruj.Luar)<i> (Rp. 300.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll373615228"
-							name="id_pemeriksaan[1315][373]" value="373" onclick="paketPemeriksaan(373615228);"> Kultur
-						Darah (Ruj.Luar)<i> (Rp. 300.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll386618025"
-							name="id_pemeriksaan[1315][386]" value="386" onclick="paketPemeriksaan(386618025);"> Swab
-						Pertusis (Ruj. Luar)<i> (Rp. 0)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll370614921"
-							name="id_pemeriksaan[1315][370]" value="370" onclick="paketPemeriksaan(370614921);">
-						Pembacaan Pewarnaan Gram<i> (Rp. 49.500)</i><br>
-					</div>
-				</div>
-				<div class="card accordion">
-					<center onclick="hideAndSeek(&#39;Demo1313&#39;)">
-						<h4 style="margin: 5px;"><b>HISTOPATOLOGI </b></h4>
-					</center>
-					<div class="panel" id="Demo1313" style="display: none;">
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll4606552" name="id_pemeriksaan[1313][4]"
-							value="4" onclick="paketPemeriksaan(4606552);"> Biopsi esofagus, gaster, colon 1-2 botol<i>
-							(Rp. 400.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll3606551" name="id_pemeriksaan[1313][3]"
-							value="3" onclick="paketPemeriksaan(3606551);"> Jaringan kecil &lt; 5 cm (&lt; 5 cc)<i> (Rp.
-							350.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll2606550" name="id_pemeriksaan[1313][2]"
-							value="2" onclick="paketPemeriksaan(2606550);"> Jaringan sedang 5 - 10 cm (5 - 10 cc)<i>
-							(Rp. 450.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll1606549" name="id_pemeriksaan[1313][1]"
-							value="1" onclick="paketPemeriksaan(1606549);"> Jaringan besar &gt; 10 cm (&gt; 10 cc) atau
-						2 lokasi yang berbeda<i> (Rp. 600.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll5606553" name="id_pemeriksaan[1313][5]"
-							value="5" onclick="paketPemeriksaan(5606553);"> Biopsi esofagus, gaster, colon 3-4 botol<i>
-							(Rp. 450.000)</i><br>
-					</div>
-				</div>
-				<div class="card accordion">
-					<center onclick="hideAndSeek(&#39;Demo1293&#39;)">
-						<h4 style="margin: 5px;"><b>HEMATOLOGI </b></h4>
-					</center>
-					<div class="panel" id="Demo1293" style="display: none;">
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll53606629" name="id_pemeriksaan[1293][53]"
-							value="53" onclick="paketPemeriksaan(53606629);"> APTT<i> (Rp. 93.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll46606622" name="id_pemeriksaan[1293][46]"
-							value="46" onclick="paketPemeriksaan(46606622);"> Agregasi Trombosit<i> (Rp. 93.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll45606621" name="id_pemeriksaan[1293][45]"
-							value="45" onclick="paketPemeriksaan(45606621);"> Coombs Test<i> (Rp. 49.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll56606632" name="id_pemeriksaan[1293][56]"
-							value="56" onclick="paketPemeriksaan(56606632);"> D-Dimer<i> (Rp. 627.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll31606607" name="id_pemeriksaan[1293][31]"
-							value="31" onclick="paketPemeriksaan(31606607);"> Darah Rutin 5 Diff<i> (Rp. 82.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll36606612" name="id_pemeriksaan[1293][36]"
-							value="36" onclick="paketPemeriksaan(36606612);"> Eosinofil<i> (Rp. 13.750)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll55606631" name="id_pemeriksaan[1293][55]"
-							value="55" onclick="paketPemeriksaan(55606631);"> G6PD<i> (Rp. 93.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll54606758" name="id_pemeriksaan[1293][54]"
-							value="54" onclick="paketPemeriksaan(54606758);"> Golongan Darah dan Rhesus<i> (Rp.
-							18.700)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll32606608" name="id_pemeriksaan[1293][32]"
-							value="32" onclick="paketPemeriksaan(32606608);"> HITUNG JENIS LEUKOSIT<i> (Rp.
-							13.750)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll48606624" name="id_pemeriksaan[1293][48]"
-							value="48" onclick="paketPemeriksaan(48606624);"> Hb Elektroforesis<i> (Rp. 385.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll30606606" name="id_pemeriksaan[1293][30]"
-							value="30" onclick="paketPemeriksaan(30606606);"> Hematokrit<i> (Rp. 13.750)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll52606628" name="id_pemeriksaan[1293][52]"
-							value="52" onclick="paketPemeriksaan(52606628);"> INR<i> (Rp. 99.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll47606623" name="id_pemeriksaan[1293][47]"
-							value="47" onclick="paketPemeriksaan(47606623);"> Interpretasi Hasil Agregasi Trombosit<i>
-							(Rp. 165.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll35606611" name="id_pemeriksaan[1293][35]"
-							value="35" onclick="paketPemeriksaan(35606611);"> Laju Endap Darah (LED)<i> (Rp.
-							16.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll57606633" name="id_pemeriksaan[1293][57]"
-							value="57" onclick="paketPemeriksaan(57606633);"> MALARIA<i> (Rp. 33.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll51606627" name="id_pemeriksaan[1293][51]"
-							value="51" onclick="paketPemeriksaan(51606627);"> PT<i> (Rp. 93.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll41606617" name="id_pemeriksaan[1293][41]"
-							value="41" onclick="paketPemeriksaan(41606617);"> Pembacaan Sel LE<i> (Rp. 49.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll44606620" name="id_pemeriksaan[1293][44]"
-							value="44" onclick="paketPemeriksaan(44606620);"> Pembacaan Sel LPB<i> (Rp. 49.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll43606619" name="id_pemeriksaan[1293][43]"
-							value="43" onclick="paketPemeriksaan(43606619);"> Pembacaan peparat Sumsum tulang<i> (Rp.
-							165.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll39606615" name="id_pemeriksaan[1293][39]"
-							value="39" onclick="paketPemeriksaan(39606615);"> Percobaan Pembendungan<i> (Rp.
-							38.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll42606618" name="id_pemeriksaan[1293][42]"
-							value="42" onclick="paketPemeriksaan(42606618);"> Pewarnaan Sumsum Tulang<i> (Rp.
-							49.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll37606613" name="id_pemeriksaan[1293][37]"
-							value="37" onclick="paketPemeriksaan(37606613);"> Retikulosit<i> (Rp. 13.750)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll38606614" name="id_pemeriksaan[1293][38]"
-							value="38" onclick="paketPemeriksaan(38606614);"> Retraksi Pembekuan<i> (Rp. 13.750)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll40606616" name="id_pemeriksaan[1293][40]"
-							value="40" onclick="paketPemeriksaan(40606616);"> Sel LE<i> (Rp. 27.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll50606626" name="id_pemeriksaan[1293][50]"
-							value="50" onclick="paketPemeriksaan(50606626);"> Waktu Pembekuan (CT)<i> (Rp.
-							13.750)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll49606625" name="id_pemeriksaan[1293][49]"
-							value="49" onclick="paketPemeriksaan(49606625);"> Waktu Perdarahan (BT)<i> (Rp.
-							13.750)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll369614914"
-							name="id_pemeriksaan[1293][369]" value="369" onclick="paketPemeriksaan(369614914);">
-						Gambaran Darah Tepi<i> (Rp. 115.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll184606605"
-							name="id_pemeriksaan[1293][184]" value="184" onclick="paketPemeriksaan(184606605);"> DARAH
-						RUTIN 3 Diff<i> (Rp. 49.500)</i><br>
-					</div>
-				</div>
-				<div class="card accordion">
-					<center onclick="hideAndSeek(&#39;Demo1317&#39;)">
-						<h4 style="margin: 5px;"><b>IMUNOSEROLOGI </b></h4>
-					</center>
-					<div class="panel" id="Demo1317" style="display: none;">
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll382617524"
-							name="id_pemeriksaan[1317][382]" value="382" onclick="paketPemeriksaan(382617524);">
-						Pemeriksaan Campak<i>Semua (Rp. 0)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll121606697"
-							name="id_pemeriksaan[1317][121]" value="121" onclick="paketPemeriksaan(121606697);"> ASTO<i>
-							(Rp. 33.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll118606694"
-							name="id_pemeriksaan[1317][118]" value="118" onclick="paketPemeriksaan(118606694);"> Analisa
-						Sperma<i> (Rp. 71.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll140606716"
-							name="id_pemeriksaan[1317][140]" value="140" onclick="paketPemeriksaan(140606716);"> Analisa
-						gas darah<i> (Rp. 264.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll133606709"
-							name="id_pemeriksaan[1317][133]" value="133" onclick="paketPemeriksaan(133606709);"> Anti
-						HBc IgM<i> (Rp. 302.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll133606731"
-							name="id_pemeriksaan[1317][133]" value="133" onclick="paketPemeriksaan(133606731);"> Anti
-						HBc IgM<i> (Rp. 302.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll127606703"
-							name="id_pemeriksaan[1317][127]" value="127" onclick="paketPemeriksaan(127606703);"> Anti
-						HCV Kuantitatif<i> (Rp. 275.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll126606702"
-							name="id_pemeriksaan[1317][126]" value="126" onclick="paketPemeriksaan(126606702);"> Anti
-						HCV Rapid tes<i> (Rp. 110.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll128606704"
-							name="id_pemeriksaan[1317][128]" value="128" onclick="paketPemeriksaan(128606704);"> Anti
-						HCV core Ag<i> (Rp. 715.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll159606736"
-							name="id_pemeriksaan[1317][159]" value="159" onclick="paketPemeriksaan(159606736);"> CA-
-						15-3<i> (Rp. 605.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll161606738"
-							name="id_pemeriksaan[1317][161]" value="161" onclick="paketPemeriksaan(161606738);">
-						CA-12-3<i> (Rp. 61.600)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll160606737"
-							name="id_pemeriksaan[1317][160]" value="160" onclick="paketPemeriksaan(160606737);">
-						CA-12-5<i> (Rp. 660.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll125606701"
-							name="id_pemeriksaan[1317][125]" value="125" onclick="paketPemeriksaan(125606701);"> CD4<i>
-							(Rp. 181.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll162606739"
-							name="id_pemeriksaan[1317][162]" value="162" onclick="paketPemeriksaan(162606739);"> CEA<i>
-							(Rp. 330.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll157606734"
-							name="id_pemeriksaan[1317][157]" value="157" onclick="paketPemeriksaan(157606734);"> CMV
-						IgG<i> (Rp. 214.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll158606735"
-							name="id_pemeriksaan[1317][158]" value="158" onclick="paketPemeriksaan(158606735);"> CMV
-						IgM<i> (Rp. 214.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll122606698"
-							name="id_pemeriksaan[1317][122]" value="122" onclick="paketPemeriksaan(122606698);"> CRP<i>
-							(Rp. 33.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll139606715"
-							name="id_pemeriksaan[1317][139]" value="139" onclick="paketPemeriksaan(139606715);">
-						Elektroforesis Protein<i> (Rp. 41.800)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll114606690"
-							name="id_pemeriksaan[1317][114]" value="114" onclick="paketPemeriksaan(114606690);"> Faktor
-						Rheumatoid<i> (Rp. 33.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll148606724"
-							name="id_pemeriksaan[1317][148]" value="148" onclick="paketPemeriksaan(148606724);"> Free
-						T3<i> (Rp. 143.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll151606727"
-							name="id_pemeriksaan[1317][151]" value="151" onclick="paketPemeriksaan(151606727);"> Free
-						T4<i> (Rp. 143.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll147606723"
-							name="id_pemeriksaan[1317][147]" value="147" onclick="paketPemeriksaan(147606723);"> HBEAg
-						kuantitatif<i> (Rp. 302.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll141606717"
-							name="id_pemeriksaan[1317][141]" value="141" onclick="paketPemeriksaan(141606717);"> HBSAG
-						kuantitatif<i> (Rp. 214.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll119606695"
-							name="id_pemeriksaan[1317][119]" value="119" onclick="paketPemeriksaan(119606695);"> HBsAg
-						Rapid Tes<i> (Rp. 38.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll138606714"
-							name="id_pemeriksaan[1317][138]" value="138" onclick="paketPemeriksaan(138606714);"> HCG
-						Titer<i> (Rp. 49.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll129606705"
-							name="id_pemeriksaan[1317][129]" value="129" onclick="paketPemeriksaan(129606705);"> HIV 1
-						Strategi<i> (Rp. 88.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll130606706"
-							name="id_pemeriksaan[1317][130]" value="130" onclick="paketPemeriksaan(130606706);"> HIV 2
-						Strategi<i> (Rp. 132.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll131606707"
-							name="id_pemeriksaan[1317][131]" value="131" onclick="paketPemeriksaan(131606707);"> HIV 3
-						Strategi<i> (Rp. 203.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll144606720"
-							name="id_pemeriksaan[1317][144]" value="144" onclick="paketPemeriksaan(144606720);"> HIV-1
-						RNA (VIRAL LOAD) (Program)<i> (Rp. 0)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll132606708"
-							name="id_pemeriksaan[1317][132]" value="132" onclick="paketPemeriksaan(132606708);">
-						HbeAg<i> (Rp. 302.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll146606722"
-							name="id_pemeriksaan[1317][146]" value="146" onclick="paketPemeriksaan(146606722);"> IgM
-						anti HAV kuantitatif<i> (Rp. 275.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll163606740"
-							name="id_pemeriksaan[1317][163]" value="163" onclick="paketPemeriksaan(163606740);"> PSA<i>
-							(Rp. 330.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll116606692"
-							name="id_pemeriksaan[1317][116]" value="116" onclick="paketPemeriksaan(116606692);"> Rapid
-						Antibodi Sars-cov2<i> (Rp. 150.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll117606693"
-							name="id_pemeriksaan[1317][117]" value="117" onclick="paketPemeriksaan(117606693);"> Rapid
-						Antigen Sars-cov2<i> (Rp. 70.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll155606732"
-							name="id_pemeriksaan[1317][155]" value="155" onclick="paketPemeriksaan(155606732);"> Rubella
-						IgG<i> (Rp. 214.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll156606733"
-							name="id_pemeriksaan[1317][156]" value="156" onclick="paketPemeriksaan(156606733);"> Rubella
-						IgM<i> (Rp. 275.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll135606711"
-							name="id_pemeriksaan[1317][135]" value="135" onclick="paketPemeriksaan(135606711);">
-						Serologi Demam Berdarah (NSI)<i> (Rp. 203.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll134606710"
-							name="id_pemeriksaan[1317][134]" value="134" onclick="paketPemeriksaan(134606710);">
-						Serologi Demam Berdarah (combo)<i> (Rp. 176.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll149606725"
-							name="id_pemeriksaan[1317][149]" value="149" onclick="paketPemeriksaan(149606725);"> T3<i>
-							(Rp. 110.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll152606728"
-							name="id_pemeriksaan[1317][152]" value="152" onclick="paketPemeriksaan(152606728);"> T4<i>
-							(Rp. 110.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll123606699"
-							name="id_pemeriksaan[1317][123]" value="123" onclick="paketPemeriksaan(123606699);"> TPHA
-						Rapid Tes<i> (Rp. 77.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll150606726"
-							name="id_pemeriksaan[1317][150]" value="150" onclick="paketPemeriksaan(150606726);"> TSH<i>
-							(Rp. 110.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll153606729"
-							name="id_pemeriksaan[1317][153]" value="153" onclick="paketPemeriksaan(153606729);">
-						Toxoplasma IgG<i> (Rp. 214.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll154606730"
-							name="id_pemeriksaan[1317][154]" value="154" onclick="paketPemeriksaan(154606730);">
-						Toxoplasma IgM<i> (Rp. 214.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll145606721"
-							name="id_pemeriksaan[1317][145]" value="145" onclick="paketPemeriksaan(145606721);">
-						Troponin I<i> (Rp. 302.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll136606712"
-							name="id_pemeriksaan[1317][136]" value="136" onclick="paketPemeriksaan(136606712);"> Tubex
-						TF<i> (Rp. 203.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll124606700"
-							name="id_pemeriksaan[1317][124]" value="124" onclick="paketPemeriksaan(124606700);"> VDRL<i>
-							(Rp. 49.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll137606713"
-							name="id_pemeriksaan[1317][137]" value="137" onclick="paketPemeriksaan(137606713);">
-						Widal<i> (Rp. 49.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll120606696"
-							name="id_pemeriksaan[1317][120]" value="120" onclick="paketPemeriksaan(120606696);"> anti
-						HBS Rapid tes<i> (Rp. 38.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll142606718"
-							name="id_pemeriksaan[1317][142]" value="142" onclick="paketPemeriksaan(142606718);"> anti
-						HBS kuantitatif<i> (Rp. 214.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll379617150"
-							name="id_pemeriksaan[1317][379]" value="379" onclick="paketPemeriksaan(379617150);"> HIV 3
-						Strategi<i> (Rp. 0)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll378617149"
-							name="id_pemeriksaan[1317][378]" value="378" onclick="paketPemeriksaan(378617149);"> HIV 2
-						Strategi<i> (Rp. 0)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll383617549"
-							name="id_pemeriksaan[1317][383]" value="383" onclick="paketPemeriksaan(383617549);"> Hbsag
-						Rapid Tes Skrining PPI<i>Semua (Rp. 0)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll377617148"
-							name="id_pemeriksaan[1317][377]" value="377" onclick="paketPemeriksaan(377617148);"> HIV 1
-						Strategi<i> (Rp. 0)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll387618064"
-							name="id_pemeriksaan[1317][387]" value="387" onclick="paketPemeriksaan(387618064);"> Ana
-						Profile (Ruj. Luar) <i>Semua (Rp. 1.667.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll381617382"
-							name="id_pemeriksaan[1317][381]" value="381" onclick="paketPemeriksaan(381617382);"> HBV
-						Viral load <i>Semua (Rp. 0)</i><br>
-					</div>
-				</div>
-				<div class="card accordion">
-					<center onclick="hideAndSeek(&#39;Demo1294&#39;)">
-						<h4 style="margin: 5px;"><b>KIMIA DARAH </b></h4>
-					</center>
-					<div class="panel" id="Demo1294" style="display: none;">
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll59606635" name="id_pemeriksaan[1294][59]"
-							value="59" onclick="paketPemeriksaan(59606635);"> Albumin<i> (Rp. 24.200)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll84606660" name="id_pemeriksaan[1294][84]"
-							value="84" onclick="paketPemeriksaan(84606660);"> Alkali Fosfatase<i> (Rp. 38.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll87606663" name="id_pemeriksaan[1294][87]"
-							value="87" onclick="paketPemeriksaan(87606663);"> Amilase<i> (Rp. 82.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll68606644" name="id_pemeriksaan[1294][68]"
-							value="68" onclick="paketPemeriksaan(68606644);"> Asam Urat<i> (Rp. 24.200)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll62606638" name="id_pemeriksaan[1294][62]"
-							value="62" onclick="paketPemeriksaan(62606638);"> Bilirubin Direct<i> (Rp. 24.200)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll63606639" name="id_pemeriksaan[1294][63]"
-							value="63" onclick="paketPemeriksaan(63606639);"> Bilirubin Indirect<i> (Rp. 16.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll80606656" name="id_pemeriksaan[1294][80]"
-							value="80" onclick="paketPemeriksaan(80606656);"> CKMB<i> (Rp. 181.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll70606646" name="id_pemeriksaan[1294][70]"
-							value="70" onclick="paketPemeriksaan(70606646);"> Cholesterol total<i> (Rp. 24.200)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll97606673" name="id_pemeriksaan[1294][97]"
-							value="97" onclick="paketPemeriksaan(97606673);"> Clorida<i> (Rp. 12.320)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll67606643" name="id_pemeriksaan[1294][67]"
-							value="67" onclick="paketPemeriksaan(67606643);"> Creatinin<i> (Rp. 24.200)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll82606658" name="id_pemeriksaan[1294][82]"
-							value="82" onclick="paketPemeriksaan(82606658);"> Creatinine Clearance<i> (Rp.
-							49.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll93606669" name="id_pemeriksaan[1294][93]"
-							value="93" onclick="paketPemeriksaan(93606669);"> ELEKTROLITE<i> (Rp. 176.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll79606655" name="id_pemeriksaan[1294][79]"
-							value="79" onclick="paketPemeriksaan(79606655);"> Fe-TIBC<i> (Rp. 49.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll81606657" name="id_pemeriksaan[1294][81]"
-							value="81" onclick="paketPemeriksaan(81606657);"> Gamma GT<i> (Rp. 49.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll60606636" name="id_pemeriksaan[1294][60]"
-							value="60" onclick="paketPemeriksaan(60606636);"> Globulin<i> (Rp. 16.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll75606651" name="id_pemeriksaan[1294][75]"
-							value="75" onclick="paketPemeriksaan(75606651);"> Glukosa 2 Jam PP<i> (Rp. 22.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll76606652" name="id_pemeriksaan[1294][76]"
-							value="76" onclick="paketPemeriksaan(76606652);"> Glukosa 2 Jam PP Stick<i> (Rp.
-							22.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll90606666" name="id_pemeriksaan[1294][90]"
-							value="90" onclick="paketPemeriksaan(90606666);"> Glukosa 6 Fosfodehidrogenase<i> (Rp.
-							82.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll74606650" name="id_pemeriksaan[1294][74]"
-							value="74" onclick="paketPemeriksaan(74606650);"> Glukosa Puasa Stick<i> (Rp.
-							22.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll77606653" name="id_pemeriksaan[1294][77]"
-							value="77" onclick="paketPemeriksaan(77606653);"> Glukosa Sewaktu<i> (Rp. 22.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll78606654" name="id_pemeriksaan[1294][78]"
-							value="78" onclick="paketPemeriksaan(78606654);"> Glukosa Sewaktu Stick<i> (Rp.
-							22.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll73606649" name="id_pemeriksaan[1294][73]"
-							value="73" onclick="paketPemeriksaan(73606649);"> Glukosa puasa<i> (Rp. 22.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll92606668" name="id_pemeriksaan[1294][92]"
-							value="92" onclick="paketPemeriksaan(92606668);"> HBA1C<i> (Rp. 181.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll71606647" name="id_pemeriksaan[1294][71]"
-							value="71" onclick="paketPemeriksaan(71606647);"> HDL-Cholesterol<i> (Rp. 49.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll95606671" name="id_pemeriksaan[1294][95]"
-							value="95" onclick="paketPemeriksaan(95606671);"> Kalium<i> (Rp. 12.320)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll96606672" name="id_pemeriksaan[1294][96]"
-							value="96" onclick="paketPemeriksaan(96606672);"> Kalsium<i> (Rp. 12.320)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll85606661" name="id_pemeriksaan[1294][85]"
-							value="85" onclick="paketPemeriksaan(85606661);"> LDH<i> (Rp. 82.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll72606648" name="id_pemeriksaan[1294][72]"
-							value="72" onclick="paketPemeriksaan(72606648);"> LDL-Cholesterol<i> (Rp. 16.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll86606662" name="id_pemeriksaan[1294][86]"
-							value="86" onclick="paketPemeriksaan(86606662);"> Lipase<i> (Rp. 77.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll91606667" name="id_pemeriksaan[1294][91]"
-							value="91" onclick="paketPemeriksaan(91606667);"> Lipo protein Alfa/Beta<i> (Rp.
-							34.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll94606670" name="id_pemeriksaan[1294][94]"
-							value="94" onclick="paketPemeriksaan(94606670);"> Natrium<i> (Rp. 12.320)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll64606640" name="id_pemeriksaan[1294][64]"
-							value="64" onclick="paketPemeriksaan(64606640);"> SGOT<i> (Rp. 24.200)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll65606641" name="id_pemeriksaan[1294][65]"
-							value="65" onclick="paketPemeriksaan(65606641);"> SGPT<i> (Rp. 24.200)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll88606664" name="id_pemeriksaan[1294][88]"
-							value="88" onclick="paketPemeriksaan(88606664);"> TIBC<i> (Rp. 49.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll61606637" name="id_pemeriksaan[1294][61]"
-							value="61" onclick="paketPemeriksaan(61606637);"> Total Bilirubin<i> (Rp. 24.200)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll58606634" name="id_pemeriksaan[1294][58]"
-							value="58" onclick="paketPemeriksaan(58606634);"> Total Protein<i> (Rp. 24.200)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll69606645" name="id_pemeriksaan[1294][69]"
-							value="69" onclick="paketPemeriksaan(69606645);"> Trigliserida<i> (Rp. 33.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll66606642" name="id_pemeriksaan[1294][66]"
-							value="66" onclick="paketPemeriksaan(66606642);"> Ureum<i> (Rp. 24.200)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll83606659" name="id_pemeriksaan[1294][83]"
-							value="83" onclick="paketPemeriksaan(83606659);"> Ureum Clearance<i> (Rp. 49.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll89606665" name="id_pemeriksaan[1294][89]"
-							value="89" onclick="paketPemeriksaan(89606665);"> lipid Total<i> (Rp. 34.000)</i><br>
-					</div>
-				</div>
-				<div class="card accordion">
-					<center onclick="hideAndSeek(&#39;Demo1318&#39;)">
-						<h4 style="margin: 5px;"><b>KIMIA KLINIK </b></h4>
-					</center>
-					<div class="panel" id="Demo1318" style="display: none;">
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll165617365"
-							name="id_pemeriksaan[1318][165]" value="165" onclick="paketPemeriksaan(165617365);"> Hitung
-						jenis<i>Semua (Rp. 33.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll164606741"
-							name="id_pemeriksaan[1318][164]" value="164" onclick="paketPemeriksaan(164606741);"> Jumlah
-						Sel<i> (Rp. 33.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll165606742"
-							name="id_pemeriksaan[1318][165]" value="165" onclick="paketPemeriksaan(165606742);"> Hitung
-						jenis<i> (Rp. 33.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll166606743"
-							name="id_pemeriksaan[1318][166]" value="166" onclick="paketPemeriksaan(166606743);">
-						Nonne/pandy<i> (Rp. 33.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll167606744"
-							name="id_pemeriksaan[1318][167]" value="167" onclick="paketPemeriksaan(167606744);"> LCS
-						Paket (Sel, protein,glukosa)<i> (Rp. 93.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll168606745"
-							name="id_pemeriksaan[1318][168]" value="168" onclick="paketPemeriksaan(168606745);"> Cairan
-						Pleura Paket<i> (Rp. 93.500)</i><br>
-					</div>
-				</div>
-				<div class="card accordion">
-					<center onclick="hideAndSeek(&#39;Demo1314&#39;)">
-						<h4 style="margin: 5px;"><b>PROSESING JARINGAN </b></h4>
-					</center>
-					<div class="panel" id="Demo1314" style="display: none;">
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll13606561" name="id_pemeriksaan[1314][13]"
-							value="13" onclick="paketPemeriksaan(13606561);"> Jaringan kecil 1 - 5 cm (1 - 5 cc)<i> (Rp.
-							224.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll18606567" name="id_pemeriksaan[1314][18]"
-							value="18" onclick="paketPemeriksaan(18606567);"> VC/Potong beku/imprint<i> (Rp.
-							453.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll17606566" name="id_pemeriksaan[1314][17]"
-							value="17" onclick="paketPemeriksaan(17606566);"> FNAB (prosesing slide)<i> (Rp.
-							100.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll16606565" name="id_pemeriksaan[1314][16]"
-							value="16" onclick="paketPemeriksaan(16606565);"> Sputum 3x<i> (Rp. 100.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll15606563" name="id_pemeriksaan[1314][15]"
-							value="15" onclick="paketPemeriksaan(15606563);"> Sitologi: Cairan
-						pleura/asites/sendi/urine/bilasan bronchus/singkatan<i> (Rp. 130.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll12606560" name="id_pemeriksaan[1314][12]"
-							value="12" onclick="paketPemeriksaan(12606560);"> Jaringan besar &gt; 5 cm (&gt; 5 cc) atau
-						2 lokasi yang berbeda<i> (Rp. 275.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll19606568" name="id_pemeriksaan[1314][19]"
-							value="19" onclick="paketPemeriksaan(19606568);"> FNAB (baca slide)<i> (Rp. 175.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll14606562" name="id_pemeriksaan[1314][14]"
-							value="14" onclick="paketPemeriksaan(14606562);"> Pengulangan processing per slide<i> (Rp.
-							17.500)</i><br>
-					</div>
-				</div>
-				<div class="card accordion">
-					<center onclick="hideAndSeek(&#39;Demo1299&#39;)">
-						<h4 style="margin: 5px;"><b>PARASITOLOGI </b></h4>
-					</center>
-					<div class="panel" id="Demo1299" style="display: none;">
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll384617616"
-							name="id_pemeriksaan[1299][384]" value="384" onclick="paketPemeriksaan(384617616);"> Filaria
-						(Sediaan Darah Tebal)<i> (Rp. 36.300)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll384617613"
-							name="id_pemeriksaan[1299][384]" value="384" onclick="paketPemeriksaan(384617613);"> Filaria
-						(Sediaan Darah Tebal)<i>Semua (Rp. 36.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll113606689"
-							name="id_pemeriksaan[1299][113]" value="113" onclick="paketPemeriksaan(113606689);"> Hitung
-						jumlah telur cacing<i> (Rp. 27.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll112606688"
-							name="id_pemeriksaan[1299][112]" value="112" onclick="paketPemeriksaan(112606688);"> Darah
-						samar<i> (Rp. 71.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll111606687"
-							name="id_pemeriksaan[1299][111]" value="111" onclick="paketPemeriksaan(111606687);"> Feces
-						Rutin<i> (Rp. 33.000)</i><br>
-					</div>
-				</div>
-				<div class="card accordion">
-					<center onclick="hideAndSeek(&#39;Demo1302&#39;)">
-						<h4 style="margin: 5px;"><b>SITOLOGI </b></h4>
-					</center>
-					<div class="panel" id="Demo1302" style="display: none;">
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll6606554" name="id_pemeriksaan[1302][6]"
-							value="6" onclick="paketPemeriksaan(6606554);"> FNAB (pengambilan + baca slide)<i> (Rp.
-							450.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll7606555" name="id_pemeriksaan[1302][7]"
-							value="7" onclick="paketPemeriksaan(7606555);"> Pap's smear<i> (Rp. 100.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll8606556" name="id_pemeriksaan[1302][8]"
-							value="8" onclick="paketPemeriksaan(8606556);"> Pap's smear dengan tindakan<i> (Rp.
-							190.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll7606564" name="id_pemeriksaan[1302][7]"
-							value="7" onclick="paketPemeriksaan(7606564);"> Pap's smear<i> (Rp. 85.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll10606558" name="id_pemeriksaan[1302][10]"
-							value="10" onclick="paketPemeriksaan(10606558);"> Cairan pleura/asites/sendi/urine/bilasan
-						bronchus/singkatan<i> (Rp. 275.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll11606559" name="id_pemeriksaan[1302][11]"
-							value="11" onclick="paketPemeriksaan(11606559);"> Scrapping/imprint/prozen secion pada waktu
-						operasi (VC)<i> (Rp. 900.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll9606557" name="id_pemeriksaan[1302][9]"
-							value="9" onclick="paketPemeriksaan(9606557);"> Sputum 1x / 3x<i> (Rp. 360.000)</i><br>
-					</div>
-				</div>
-				<div class="card accordion">
-					<center onclick="hideAndSeek(&#39;Demo1316&#39;)">
-						<h4 style="margin: 5px;"><b>URINALISA </b></h4>
-					</center>
-					<div class="panel" id="Demo1316" style="display: none;">
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll385617908"
-							name="id_pemeriksaan[1316][385]" value="385" onclick="paketPemeriksaan(385617908);"> Protein
-						Urine<i> (Rp. 12.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll115606691"
-							name="id_pemeriksaan[1316][115]" value="115" onclick="paketPemeriksaan(115606691);"> HCG
-						Rapid tes<i> (Rp. 27.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll169606746"
-							name="id_pemeriksaan[1316][169]" value="169" onclick="paketPemeriksaan(169606746);">
-						METHAMPETAMINE<i> (Rp. 44.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll170606747"
-							name="id_pemeriksaan[1316][170]" value="170" onclick="paketPemeriksaan(170606747);">
-						COCAINE<i> (Rp. 44.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll171606748"
-							name="id_pemeriksaan[1316][171]" value="171" onclick="paketPemeriksaan(171606748);">
-						MORPHINE<i> (Rp. 44.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll172606749"
-							name="id_pemeriksaan[1316][172]" value="172" onclick="paketPemeriksaan(172606749);">
-						MARIYUANA<i> (Rp. 44.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll174606751"
-							name="id_pemeriksaan[1316][174]" value="174" onclick="paketPemeriksaan(174606751);">
-						BENZODIAPINE<i> (Rp. 44.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll175606752"
-							name="id_pemeriksaan[1316][175]" value="175" onclick="paketPemeriksaan(175606752);"> TES
-						NARKOBA PAKET 3 INDIKATOR<i> (Rp. 120.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll176606753"
-							name="id_pemeriksaan[1316][176]" value="176" onclick="paketPemeriksaan(176606753);"> TES
-						NARKOBA PAKET 5 INDIKATOR<i> (Rp. 250.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll177606754"
-							name="id_pemeriksaan[1316][177]" value="177" onclick="paketPemeriksaan(177606754);"> TES
-						NARKOBA PAKET 6 INDIKATOR<i> (Rp. 250.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll178606755"
-							name="id_pemeriksaan[1316][178]" value="178" onclick="paketPemeriksaan(178606755);">
-						Plebotomi<i> (Rp. 165.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll180606757"
-							name="id_pemeriksaan[1316][180]" value="180" onclick="paketPemeriksaan(180606757);"> Titipan
-						Darah/Pasien<i> (Rp. 22.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll181606759"
-							name="id_pemeriksaan[1316][181]" value="181" onclick="paketPemeriksaan(181606759);"> Tes
-						Silang Saline<i> (Rp. 33.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll182606760"
-							name="id_pemeriksaan[1316][182]" value="182" onclick="paketPemeriksaan(182606760);"> Tes
-						Coombs Direk dan Indirek<i> (Rp. 715.000)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll110606686"
-							name="id_pemeriksaan[1316][110]" value="110" onclick="paketPemeriksaan(110606686);">
-						SEDIMEN<i> (Rp. 16.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll183606761"
-							name="id_pemeriksaan[1316][183]" value="183" onclick="paketPemeriksaan(183606761);"> Cross
-						Match<i> (Rp. 82.500)</i><br>
-
-
-						<input type="checkbox" class="pemeriksaan" id="checkAll109606685"
-							name="id_pemeriksaan[1316][109]" value="109" onclick="paketPemeriksaan(109606685);"> URINE
-						RUTIN PAKET<i> (Rp. 27.500)</i><br>
-					</div>
-				</div>
-
-				<label>Diagnosa Pasien* </label>
-				<textarea name="catatan" id="catatan" cols="100">CONTOH BAE
-</textarea>
-
-				<br>
-
-				<div class="container-pa"> <!-- container-pa -->
-				<div class="card-pa"> <!-- card-pa -->
-					<div class="card-pa-header">
-						INFORMASI HISTOPATOLOGI / PATOLOGI ANATOMI
-						<span class="card-pa-badge">PA</span>
-					</div> <!-- card-pa-header -->
-					<div class="card-pa-body">
-
-						<div class="pa-notice">
-							&#9432; Informasi berikut hanya wajib diisi apabila pemeriksaan
-							<strong>Histopatologi</strong>, <strong>Sitologi</strong>, atau <strong>Prosesing
-								Jaringan</strong> dipilih.
-						</div>
-
-						<div class="pa-row pa-admin-row">
-							<div class="pa-col pa-col-6">
-								<label class="pa-label">No. PA</label>
-								<input type="text" name="pa_no_pa" placeholder="Nomor PA">
-							</div>
-							<div class="pa-col pa-col-6">
-								<label class="pa-label">Tanggal Diterima</label>
-								<input type="date" name="pa_tgl_diterima">
-							</div>
-						</div>
-
-						<hr class="pa-divider">
-						<div class="pa-section-title">INFORMASI KLINIS</div>
-
-						<div class="pa-row">
-							<div class="pa-col pa-col-6">
-								<label class="pa-label">Keterangan Klinik <span class="pa-req">*</span></label>
-								<textarea name="pa_keterangan_klinik" rows="3"
-									placeholder="Riwayat penyakit, terapi, kondisi klinis..."></textarea>
-							</div>
-							<div class="pa-col pa-col-6">
-								<label class="pa-label">Diagnosa Klinik <span class="pa-req">*</span> <span
-										class="pa-subtle">(diagnosa sementara)</span></label>
-								<textarea name="pa_diagnosa_klinik" rows="3"
-									placeholder="Contoh: Susp. Karsinoma mammae kanan"></textarea>
-							</div>
-						</div>
-
-						<div class="pa-row">
-							<div class="pa-col pa-col-12">
-								<label class="pa-label">Lokasi Jaringan / Organ</label>
-								<input type="text" name="pa_lokasi_jaringan"
-									placeholder="Contoh: Payudara kanan kuadran atas luar">
-							</div>
-						</div>
-
-						<hr class="pa-divider">
-						<div class="pa-section-title">INFORMASI SPESIMEN</div>
-
-						<div class="pa-row">
-							<div class="pa-col pa-col-6">
-								<strong class="pa-block-title">Cara Pengambilan</strong>
-								<div class="pa-cg-v">
-									<label><input type="checkbox" name="pa_spesimen[]" value="biopsi"> Biopsi</label>
-									<label><input type="checkbox" name="pa_spesimen[]" value="operasi"> Operasi</label>
-									<label><input type="checkbox" name="pa_spesimen[]" value="kerokan"> Kerokan</label>
-									<label><input type="checkbox" name="pa_spesimen[]" value="biopsi_aspirasi"> Biopsi
-										Aspirasi</label>
-									<label><input type="checkbox" name="pa_spesimen[]" value="apusan"> Apusan</label>
-									<label><input type="checkbox" name="pa_spesimen[]" value="cairan"> Cairan</label>
-									<label><input type="checkbox" name="pa_spesimen[]" value="sekret"> Sekret</label>
+				<div class="container-fluid p-5">
+					<div class="row row-cols-1 g-2 exam-grid">
+						<div class="col">
+							<div class="card accordion">
+								<center onclick="hideAndSeek(&#39;Demo1333&#39;)">
+									<h4><b>BANK DARAH </b></h4>
+								</center>
+								<div class="panel" id="Demo1333" style="display: none;">
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll371615190"
+										name="id_pemeriksaan[1333][371]" value="371"
+										onclick="paketPemeriksaan(371615190);">
+									Kantong
+									Darah PMI<i> (Rp. 480.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll372615197"
+										name="id_pemeriksaan[1333][372]" value="372"
+										onclick="paketPemeriksaan(372615197);">
+									Crossmatch PMI<i> (Rp. 100.000)</i><br>
 								</div>
 							</div>
-							<div class="pa-col pa-col-6 pa-fk">
-								<strong class="pa-block-title">Cairan Fiksasi</strong>
-								<div class="pa-cg-v">
-									<label><input type="checkbox" name="pa_fiksasi[]" value="formalin"> Formalin
-										10%</label>
-									<label><input type="checkbox" name="pa_fiksasi[]" value="alkohol70"> Alkohol
-										70%</label>
-									<label><input type="checkbox" name="pa_fiksasi[]" value="alkohol90"> Alkohol
-										90%</label>
+						</div> <!-- col -->
+						<div class="col">
+							<div class="card accordion">
+								<center onclick="hideAndSeek(&#39;Demo1315&#39;)">
+									<h4><b>BAKTERIOLOGI </b></h4>
+								</center>
+								<div class="panel" id="Demo1315" style="display: none;">
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll102606678"
+										name="id_pemeriksaan[1315][102]" value="102"
+										onclick="paketPemeriksaan(102606678);">
+									BTA<i>
+										(Rp. 27.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll99606675"
+										name="id_pemeriksaan[1315][99]" value="99"
+										onclick="paketPemeriksaan(99606675);">
+									COVID PCR<i> (Rp. 300.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll104606680"
+										name="id_pemeriksaan[1315][104]" value="104"
+										onclick="paketPemeriksaan(104606680);">
+									Identifikasi dan Resistensi Aerob<i> (Rp. 440.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll103606679"
+										name="id_pemeriksaan[1315][103]" value="103"
+										onclick="paketPemeriksaan(103606679);">
+									Identifikasi dan Resistensi Anaerob<i> (Rp. 660.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll105606681"
+										name="id_pemeriksaan[1315][105]" value="105"
+										onclick="paketPemeriksaan(105606681);">
+									Kultur
+									Jamur<i> (Rp. 165.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll106606682"
+										name="id_pemeriksaan[1315][106]" value="106"
+										onclick="paketPemeriksaan(106606682);">
+									Kultur
+									Thypoid (Feces)<i> (Rp. 165.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll107606683"
+										name="id_pemeriksaan[1315][107]" value="107"
+										onclick="paketPemeriksaan(107606683);">
+									Media
+									BHI Brouth<i> (Rp. 13.750)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll108606684"
+										name="id_pemeriksaan[1315][108]" value="108"
+										onclick="paketPemeriksaan(108606684);">
+									Media
+									Bactec<i> (Rp. 132.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll98606674"
+										name="id_pemeriksaan[1315][98]" value="98"
+										onclick="paketPemeriksaan(98606674);">
+									Pemeriksaan gen exspet (TCM)<i> (Rp.
+										0)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll101606677"
+										name="id_pemeriksaan[1315][101]" value="101"
+										onclick="paketPemeriksaan(101606677);">
+									Pewarnaan GRAM<i> (Rp. 115.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll100606676"
+										name="id_pemeriksaan[1315][100]" value="100"
+										onclick="paketPemeriksaan(100606676);">
+									TCM
+									COVID<i> (Rp. 300.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll386618024"
+										name="id_pemeriksaan[1315][386]" value="386"
+										onclick="paketPemeriksaan(386618024);">
+									Swab
+									Pertusis (Ruj. Luar)<i>Semua (Rp. 0)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll376615231"
+										name="id_pemeriksaan[1315][376]" value="376"
+										onclick="paketPemeriksaan(376615231);">
+									Kultur
+									Dahak (Ruj.Luar)<i> (Rp. 300.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll375615230"
+										name="id_pemeriksaan[1315][375]" value="375"
+										onclick="paketPemeriksaan(375615230);">
+									Kultur
+									Jaringan (Ruj.Luar)<i> (Rp. 300.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll374615229"
+										name="id_pemeriksaan[1315][374]" value="374"
+										onclick="paketPemeriksaan(374615229);">
+									Kultur
+									Urine (Ruj.Luar)<i> (Rp. 300.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll373615228"
+										name="id_pemeriksaan[1315][373]" value="373"
+										onclick="paketPemeriksaan(373615228);">
+									Kultur
+									Darah (Ruj.Luar)<i> (Rp. 300.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll386618025"
+										name="id_pemeriksaan[1315][386]" value="386"
+										onclick="paketPemeriksaan(386618025);">
+									Swab
+									Pertusis (Ruj. Luar)<i> (Rp. 0)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll370614921"
+										name="id_pemeriksaan[1315][370]" value="370"
+										onclick="paketPemeriksaan(370614921);">
+									Pembacaan Pewarnaan Gram<i> (Rp. 49.500)</i><br>
 								</div>
 							</div>
-						</div>
+						</div> <!-- col -->
+						<div class="col">
+							<div class="card accordion">
+								<center onclick="hideAndSeek(&#39;Demo1313&#39;)">
+									<h4><b>HISTOPATOLOGI </b></h4>
+								</center>
+								<div class="panel" id="Demo1313" style="display: none;">
 
-						<hr class="pa-divider">
-						<div class="pa-section-title">RIWAYAT PASIEN</div>
 
-						<div class="pa-ob">
-							<div class="pa-row">
-								<div class="pa-col pa-col-12">
-									<strong class="pa-block-title">Riwayat Obstetri</strong>
-									<span class="pa-badge-sm">Pasien Wanita</span>
+									<input type="checkbox" class="pemeriksaan" id="checkAll4606552"
+										name="id_pemeriksaan[1313][4]" value="4" onclick="paketPemeriksaan(4606552);">
+									Biopsi esofagus, gaster, colon 1-2 botol<i>
+										(Rp. 400.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll3606551"
+										name="id_pemeriksaan[1313][3]" value="3" onclick="paketPemeriksaan(3606551);">
+									Jaringan kecil &lt; 5 cm (&lt; 5 cc)<i> (Rp.
+										350.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll2606550"
+										name="id_pemeriksaan[1313][2]" value="2" onclick="paketPemeriksaan(2606550);">
+									Jaringan sedang 5 - 10 cm (5 - 10 cc)<i>
+										(Rp. 450.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll1606549"
+										name="id_pemeriksaan[1313][1]" value="1" onclick="paketPemeriksaan(1606549);">
+									Jaringan besar &gt; 10 cm (&gt; 10 cc) atau
+									2 lokasi yang berbeda<i> (Rp. 600.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll5606553"
+										name="id_pemeriksaan[1313][5]" value="5" onclick="paketPemeriksaan(5606553);">
+									Biopsi esofagus, gaster, colon 3-4 botol<i>
+										(Rp. 450.000)</i><br>
 								</div>
 							</div>
-							<div class="pa-row pa-ob-row">
-								<div class="pa-col pa-col-3">
-									<label class="pa-label">Haid Terakhir</label>
-									<input type="date" name="pa_haid_terakhir">
-								</div>
-								<div class="pa-col pa-col-1">
-									<label class="pa-label">G</label>
-									<input type="number" name="pa_gravida" min="0" placeholder="0">
-								</div>
-								<div class="pa-col pa-col-1">
-									<label class="pa-label">P</label>
-									<input type="number" name="pa_para" min="0" placeholder="0">
-								</div>
-								<div class="pa-col pa-col-1">
-									<label class="pa-label">A</label>
-									<input type="number" name="pa_abortus" min="0" placeholder="0">
-								</div>
-								<div class="pa-col pa-col-3">
-									<label class="pa-label">Kontrasepsi</label>
-									<select name="pa_kontrasepsi">
-										<option value="">- Pilih -</option>
-										<option>IUD</option>
-										<option>Pil KB</option>
-										<option>Suntik</option>
-										<option>Implant</option>
-										<option>Tubektomi</option>
-										<option>Lainnya</option>
-									</select>
+						</div> <!-- col -->
+						<div class="col">
+							<div class="card accordion">
+								<center onclick="hideAndSeek(&#39;Demo1293&#39;)">
+									<h4><b>HEMATOLOGI </b></h4>
+								</center>
+								<div class="panel" id="Demo1293" style="display: none;">
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll53606629"
+										name="id_pemeriksaan[1293][53]" value="53"
+										onclick="paketPemeriksaan(53606629);">
+									APTT<i> (Rp. 93.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll46606622"
+										name="id_pemeriksaan[1293][46]" value="46"
+										onclick="paketPemeriksaan(46606622);">
+									Agregasi Trombosit<i> (Rp. 93.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll45606621"
+										name="id_pemeriksaan[1293][45]" value="45"
+										onclick="paketPemeriksaan(45606621);">
+									Coombs Test<i> (Rp. 49.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll56606632"
+										name="id_pemeriksaan[1293][56]" value="56"
+										onclick="paketPemeriksaan(56606632);">
+									D-Dimer<i> (Rp. 627.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll31606607"
+										name="id_pemeriksaan[1293][31]" value="31"
+										onclick="paketPemeriksaan(31606607);">
+									Darah Rutin 5 Diff<i> (Rp. 82.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll36606612"
+										name="id_pemeriksaan[1293][36]" value="36"
+										onclick="paketPemeriksaan(36606612);">
+									Eosinofil<i> (Rp. 13.750)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll55606631"
+										name="id_pemeriksaan[1293][55]" value="55"
+										onclick="paketPemeriksaan(55606631);">
+									G6PD<i> (Rp. 93.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll54606758"
+										name="id_pemeriksaan[1293][54]" value="54"
+										onclick="paketPemeriksaan(54606758);">
+									Golongan Darah dan Rhesus<i> (Rp.
+										18.700)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll32606608"
+										name="id_pemeriksaan[1293][32]" value="32"
+										onclick="paketPemeriksaan(32606608);">
+									HITUNG JENIS LEUKOSIT<i> (Rp.
+										13.750)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll48606624"
+										name="id_pemeriksaan[1293][48]" value="48"
+										onclick="paketPemeriksaan(48606624);"> Hb
+									Elektroforesis<i> (Rp. 385.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll30606606"
+										name="id_pemeriksaan[1293][30]" value="30"
+										onclick="paketPemeriksaan(30606606);">
+									Hematokrit<i> (Rp. 13.750)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll52606628"
+										name="id_pemeriksaan[1293][52]" value="52"
+										onclick="paketPemeriksaan(52606628);">
+									INR<i> (Rp. 99.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll47606623"
+										name="id_pemeriksaan[1293][47]" value="47"
+										onclick="paketPemeriksaan(47606623);">
+									Interpretasi Hasil Agregasi Trombosit<i>
+										(Rp. 165.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll35606611"
+										name="id_pemeriksaan[1293][35]" value="35"
+										onclick="paketPemeriksaan(35606611);">
+									Laju Endap Darah (LED)<i> (Rp.
+										16.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll57606633"
+										name="id_pemeriksaan[1293][57]" value="57"
+										onclick="paketPemeriksaan(57606633);">
+									MALARIA<i> (Rp. 33.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll51606627"
+										name="id_pemeriksaan[1293][51]" value="51"
+										onclick="paketPemeriksaan(51606627);">
+									PT<i> (Rp. 93.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll41606617"
+										name="id_pemeriksaan[1293][41]" value="41"
+										onclick="paketPemeriksaan(41606617);">
+									Pembacaan Sel LE<i> (Rp. 49.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll44606620"
+										name="id_pemeriksaan[1293][44]" value="44"
+										onclick="paketPemeriksaan(44606620);">
+									Pembacaan Sel LPB<i> (Rp. 49.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll43606619"
+										name="id_pemeriksaan[1293][43]" value="43"
+										onclick="paketPemeriksaan(43606619);">
+									Pembacaan peparat Sumsum tulang<i> (Rp.
+										165.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll39606615"
+										name="id_pemeriksaan[1293][39]" value="39"
+										onclick="paketPemeriksaan(39606615);">
+									Percobaan Pembendungan<i> (Rp.
+										38.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll42606618"
+										name="id_pemeriksaan[1293][42]" value="42"
+										onclick="paketPemeriksaan(42606618);">
+									Pewarnaan Sumsum Tulang<i> (Rp.
+										49.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll37606613"
+										name="id_pemeriksaan[1293][37]" value="37"
+										onclick="paketPemeriksaan(37606613);">
+									Retikulosit<i> (Rp. 13.750)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll38606614"
+										name="id_pemeriksaan[1293][38]" value="38"
+										onclick="paketPemeriksaan(38606614);">
+									Retraksi Pembekuan<i> (Rp. 13.750)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll40606616"
+										name="id_pemeriksaan[1293][40]" value="40"
+										onclick="paketPemeriksaan(40606616);">
+									Sel LE<i> (Rp. 27.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll50606626"
+										name="id_pemeriksaan[1293][50]" value="50"
+										onclick="paketPemeriksaan(50606626);">
+									Waktu Pembekuan (CT)<i> (Rp.
+										13.750)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll49606625"
+										name="id_pemeriksaan[1293][49]" value="49"
+										onclick="paketPemeriksaan(49606625);">
+									Waktu Perdarahan (BT)<i> (Rp.
+										13.750)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll369614914"
+										name="id_pemeriksaan[1293][369]" value="369"
+										onclick="paketPemeriksaan(369614914);">
+									Gambaran Darah Tepi<i> (Rp. 115.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll184606605"
+										name="id_pemeriksaan[1293][184]" value="184"
+										onclick="paketPemeriksaan(184606605);">
+									DARAH
+									RUTIN 3 Diff<i> (Rp. 49.500)</i><br>
 								</div>
 							</div>
-						</div>
+						</div> <!-- col -->
+						<div class="col">
+							<div class="card accordion">
+								<center onclick="hideAndSeek(&#39;Demo1317&#39;)">
+									<h4><b>IMUNOSEROLOGI </b></h4>
+								</center>
+								<div class="panel" id="Demo1317" style="display: none;">
 
-						<hr class="pa-divider">
 
-						<div class="pa-row">
-							<div class="pa-col pa-col-12">
-								<strong class="pa-block-title">Riwayat Pemeriksaan PA</strong>
-								<div class="pa-radio-bar">
-									<label class="pa-ri"><input type="radio" name="pa_pernah" value="Ya"> Ya</label>
-									<label class="pa-ri"><input type="radio" name="pa_pernah" value="Tidak" checked>
-										Tidak</label>
+									<input type="checkbox" class="pemeriksaan" id="checkAll382617524"
+										name="id_pemeriksaan[1317][382]" value="382"
+										onclick="paketPemeriksaan(382617524);">
+									Pemeriksaan Campak<i>Semua (Rp. 0)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll121606697"
+										name="id_pemeriksaan[1317][121]" value="121"
+										onclick="paketPemeriksaan(121606697);">
+									ASTO<i>
+										(Rp. 33.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll118606694"
+										name="id_pemeriksaan[1317][118]" value="118"
+										onclick="paketPemeriksaan(118606694);">
+									Analisa
+									Sperma<i> (Rp. 71.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll140606716"
+										name="id_pemeriksaan[1317][140]" value="140"
+										onclick="paketPemeriksaan(140606716);">
+									Analisa
+									gas darah<i> (Rp. 264.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll133606709"
+										name="id_pemeriksaan[1317][133]" value="133"
+										onclick="paketPemeriksaan(133606709);">
+									Anti
+									HBc IgM<i> (Rp. 302.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll133606731"
+										name="id_pemeriksaan[1317][133]" value="133"
+										onclick="paketPemeriksaan(133606731);">
+									Anti
+									HBc IgM<i> (Rp. 302.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll127606703"
+										name="id_pemeriksaan[1317][127]" value="127"
+										onclick="paketPemeriksaan(127606703);">
+									Anti
+									HCV Kuantitatif<i> (Rp. 275.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll126606702"
+										name="id_pemeriksaan[1317][126]" value="126"
+										onclick="paketPemeriksaan(126606702);">
+									Anti
+									HCV Rapid tes<i> (Rp. 110.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll128606704"
+										name="id_pemeriksaan[1317][128]" value="128"
+										onclick="paketPemeriksaan(128606704);">
+									Anti
+									HCV core Ag<i> (Rp. 715.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll159606736"
+										name="id_pemeriksaan[1317][159]" value="159"
+										onclick="paketPemeriksaan(159606736);">
+									CA-
+									15-3<i> (Rp. 605.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll161606738"
+										name="id_pemeriksaan[1317][161]" value="161"
+										onclick="paketPemeriksaan(161606738);">
+									CA-12-3<i> (Rp. 61.600)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll160606737"
+										name="id_pemeriksaan[1317][160]" value="160"
+										onclick="paketPemeriksaan(160606737);">
+									CA-12-5<i> (Rp. 660.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll125606701"
+										name="id_pemeriksaan[1317][125]" value="125"
+										onclick="paketPemeriksaan(125606701);">
+									CD4<i>
+										(Rp. 181.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll162606739"
+										name="id_pemeriksaan[1317][162]" value="162"
+										onclick="paketPemeriksaan(162606739);">
+									CEA<i>
+										(Rp. 330.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll157606734"
+										name="id_pemeriksaan[1317][157]" value="157"
+										onclick="paketPemeriksaan(157606734);">
+									CMV
+									IgG<i> (Rp. 214.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll158606735"
+										name="id_pemeriksaan[1317][158]" value="158"
+										onclick="paketPemeriksaan(158606735);">
+									CMV
+									IgM<i> (Rp. 214.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll122606698"
+										name="id_pemeriksaan[1317][122]" value="122"
+										onclick="paketPemeriksaan(122606698);">
+									CRP<i>
+										(Rp. 33.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll139606715"
+										name="id_pemeriksaan[1317][139]" value="139"
+										onclick="paketPemeriksaan(139606715);">
+									Elektroforesis Protein<i> (Rp. 41.800)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll114606690"
+										name="id_pemeriksaan[1317][114]" value="114"
+										onclick="paketPemeriksaan(114606690);">
+									Faktor
+									Rheumatoid<i> (Rp. 33.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll148606724"
+										name="id_pemeriksaan[1317][148]" value="148"
+										onclick="paketPemeriksaan(148606724);">
+									Free
+									T3<i> (Rp. 143.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll151606727"
+										name="id_pemeriksaan[1317][151]" value="151"
+										onclick="paketPemeriksaan(151606727);">
+									Free
+									T4<i> (Rp. 143.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll147606723"
+										name="id_pemeriksaan[1317][147]" value="147"
+										onclick="paketPemeriksaan(147606723);">
+									HBEAg
+									kuantitatif<i> (Rp. 302.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll141606717"
+										name="id_pemeriksaan[1317][141]" value="141"
+										onclick="paketPemeriksaan(141606717);">
+									HBSAG
+									kuantitatif<i> (Rp. 214.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll119606695"
+										name="id_pemeriksaan[1317][119]" value="119"
+										onclick="paketPemeriksaan(119606695);">
+									HBsAg
+									Rapid Tes<i> (Rp. 38.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll138606714"
+										name="id_pemeriksaan[1317][138]" value="138"
+										onclick="paketPemeriksaan(138606714);">
+									HCG
+									Titer<i> (Rp. 49.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll129606705"
+										name="id_pemeriksaan[1317][129]" value="129"
+										onclick="paketPemeriksaan(129606705);">
+									HIV 1
+									Strategi<i> (Rp. 88.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll130606706"
+										name="id_pemeriksaan[1317][130]" value="130"
+										onclick="paketPemeriksaan(130606706);">
+									HIV 2
+									Strategi<i> (Rp. 132.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll131606707"
+										name="id_pemeriksaan[1317][131]" value="131"
+										onclick="paketPemeriksaan(131606707);">
+									HIV 3
+									Strategi<i> (Rp. 203.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll144606720"
+										name="id_pemeriksaan[1317][144]" value="144"
+										onclick="paketPemeriksaan(144606720);">
+									HIV-1
+									RNA (VIRAL LOAD) (Program)<i> (Rp. 0)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll132606708"
+										name="id_pemeriksaan[1317][132]" value="132"
+										onclick="paketPemeriksaan(132606708);">
+									HbeAg<i> (Rp. 302.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll146606722"
+										name="id_pemeriksaan[1317][146]" value="146"
+										onclick="paketPemeriksaan(146606722);">
+									IgM
+									anti HAV kuantitatif<i> (Rp. 275.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll163606740"
+										name="id_pemeriksaan[1317][163]" value="163"
+										onclick="paketPemeriksaan(163606740);">
+									PSA<i>
+										(Rp. 330.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll116606692"
+										name="id_pemeriksaan[1317][116]" value="116"
+										onclick="paketPemeriksaan(116606692);">
+									Rapid
+									Antibodi Sars-cov2<i> (Rp. 150.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll117606693"
+										name="id_pemeriksaan[1317][117]" value="117"
+										onclick="paketPemeriksaan(117606693);">
+									Rapid
+									Antigen Sars-cov2<i> (Rp. 70.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll155606732"
+										name="id_pemeriksaan[1317][155]" value="155"
+										onclick="paketPemeriksaan(155606732);">
+									Rubella
+									IgG<i> (Rp. 214.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll156606733"
+										name="id_pemeriksaan[1317][156]" value="156"
+										onclick="paketPemeriksaan(156606733);">
+									Rubella
+									IgM<i> (Rp. 275.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll135606711"
+										name="id_pemeriksaan[1317][135]" value="135"
+										onclick="paketPemeriksaan(135606711);">
+									Serologi Demam Berdarah (NSI)<i> (Rp. 203.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll134606710"
+										name="id_pemeriksaan[1317][134]" value="134"
+										onclick="paketPemeriksaan(134606710);">
+									Serologi Demam Berdarah (combo)<i> (Rp. 176.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll149606725"
+										name="id_pemeriksaan[1317][149]" value="149"
+										onclick="paketPemeriksaan(149606725);">
+									T3<i>
+										(Rp. 110.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll152606728"
+										name="id_pemeriksaan[1317][152]" value="152"
+										onclick="paketPemeriksaan(152606728);">
+									T4<i>
+										(Rp. 110.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll123606699"
+										name="id_pemeriksaan[1317][123]" value="123"
+										onclick="paketPemeriksaan(123606699);">
+									TPHA
+									Rapid Tes<i> (Rp. 77.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll150606726"
+										name="id_pemeriksaan[1317][150]" value="150"
+										onclick="paketPemeriksaan(150606726);">
+									TSH<i>
+										(Rp. 110.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll153606729"
+										name="id_pemeriksaan[1317][153]" value="153"
+										onclick="paketPemeriksaan(153606729);">
+									Toxoplasma IgG<i> (Rp. 214.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll154606730"
+										name="id_pemeriksaan[1317][154]" value="154"
+										onclick="paketPemeriksaan(154606730);">
+									Toxoplasma IgM<i> (Rp. 214.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll145606721"
+										name="id_pemeriksaan[1317][145]" value="145"
+										onclick="paketPemeriksaan(145606721);">
+									Troponin I<i> (Rp. 302.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll136606712"
+										name="id_pemeriksaan[1317][136]" value="136"
+										onclick="paketPemeriksaan(136606712);">
+									Tubex
+									TF<i> (Rp. 203.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll124606700"
+										name="id_pemeriksaan[1317][124]" value="124"
+										onclick="paketPemeriksaan(124606700);">
+									VDRL<i>
+										(Rp. 49.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll137606713"
+										name="id_pemeriksaan[1317][137]" value="137"
+										onclick="paketPemeriksaan(137606713);">
+									Widal<i> (Rp. 49.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll120606696"
+										name="id_pemeriksaan[1317][120]" value="120"
+										onclick="paketPemeriksaan(120606696);">
+									anti
+									HBS Rapid tes<i> (Rp. 38.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll142606718"
+										name="id_pemeriksaan[1317][142]" value="142"
+										onclick="paketPemeriksaan(142606718);">
+									anti
+									HBS kuantitatif<i> (Rp. 214.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll379617150"
+										name="id_pemeriksaan[1317][379]" value="379"
+										onclick="paketPemeriksaan(379617150);">
+									HIV 3
+									Strategi<i> (Rp. 0)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll378617149"
+										name="id_pemeriksaan[1317][378]" value="378"
+										onclick="paketPemeriksaan(378617149);">
+									HIV 2
+									Strategi<i> (Rp. 0)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll383617549"
+										name="id_pemeriksaan[1317][383]" value="383"
+										onclick="paketPemeriksaan(383617549);">
+									Hbsag
+									Rapid Tes Skrining PPI<i>Semua (Rp. 0)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll377617148"
+										name="id_pemeriksaan[1317][377]" value="377"
+										onclick="paketPemeriksaan(377617148);">
+									HIV 1
+									Strategi<i> (Rp. 0)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll387618064"
+										name="id_pemeriksaan[1317][387]" value="387"
+										onclick="paketPemeriksaan(387618064);">
+									Ana
+									Profile (Ruj. Luar) <i>Semua (Rp. 1.667.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll381617382"
+										name="id_pemeriksaan[1317][381]" value="381"
+										onclick="paketPemeriksaan(381617382);">
+									HBV
+									Viral load <i>Semua (Rp. 0)</i><br>
 								</div>
-								<div class="pa-row pa-hf-row">
-									<div class="pa-col pa-col-6 pa-hf">
-										<label class="pa-label">Tanggal Pemeriksaan</label>
-										<input type="date" name="pa_tanggal_periksa" disabled>
+							</div>
+						</div> <!-- col -->
+						<div class="col">
+							<div class="card accordion">
+								<center onclick="hideAndSeek(&#39;Demo1294&#39;)">
+									<h4><b>KIMIA DARAH </b></h4>
+								</center>
+								<div class="panel" id="Demo1294" style="display: none;">
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll59606635"
+										name="id_pemeriksaan[1294][59]" value="59"
+										onclick="paketPemeriksaan(59606635);">
+									Albumin<i> (Rp. 24.200)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll84606660"
+										name="id_pemeriksaan[1294][84]" value="84"
+										onclick="paketPemeriksaan(84606660);">
+									Alkali Fosfatase<i> (Rp. 38.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll87606663"
+										name="id_pemeriksaan[1294][87]" value="87"
+										onclick="paketPemeriksaan(87606663);">
+									Amilase<i> (Rp. 82.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll68606644"
+										name="id_pemeriksaan[1294][68]" value="68"
+										onclick="paketPemeriksaan(68606644);">
+									Asam Urat<i> (Rp. 24.200)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll62606638"
+										name="id_pemeriksaan[1294][62]" value="62"
+										onclick="paketPemeriksaan(62606638);">
+									Bilirubin Direct<i> (Rp. 24.200)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll63606639"
+										name="id_pemeriksaan[1294][63]" value="63"
+										onclick="paketPemeriksaan(63606639);">
+									Bilirubin Indirect<i> (Rp. 16.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll80606656"
+										name="id_pemeriksaan[1294][80]" value="80"
+										onclick="paketPemeriksaan(80606656);">
+									CKMB<i> (Rp. 181.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll70606646"
+										name="id_pemeriksaan[1294][70]" value="70"
+										onclick="paketPemeriksaan(70606646);">
+									Cholesterol total<i> (Rp. 24.200)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll97606673"
+										name="id_pemeriksaan[1294][97]" value="97"
+										onclick="paketPemeriksaan(97606673);">
+									Clorida<i> (Rp. 12.320)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll67606643"
+										name="id_pemeriksaan[1294][67]" value="67"
+										onclick="paketPemeriksaan(67606643);">
+									Creatinin<i> (Rp. 24.200)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll82606658"
+										name="id_pemeriksaan[1294][82]" value="82"
+										onclick="paketPemeriksaan(82606658);">
+									Creatinine Clearance<i> (Rp.
+										49.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll93606669"
+										name="id_pemeriksaan[1294][93]" value="93"
+										onclick="paketPemeriksaan(93606669);">
+									ELEKTROLITE<i> (Rp. 176.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll79606655"
+										name="id_pemeriksaan[1294][79]" value="79"
+										onclick="paketPemeriksaan(79606655);">
+									Fe-TIBC<i> (Rp. 49.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll81606657"
+										name="id_pemeriksaan[1294][81]" value="81"
+										onclick="paketPemeriksaan(81606657);">
+									Gamma GT<i> (Rp. 49.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll60606636"
+										name="id_pemeriksaan[1294][60]" value="60"
+										onclick="paketPemeriksaan(60606636);">
+									Globulin<i> (Rp. 16.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll75606651"
+										name="id_pemeriksaan[1294][75]" value="75"
+										onclick="paketPemeriksaan(75606651);">
+									Glukosa 2 Jam PP<i> (Rp. 22.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll76606652"
+										name="id_pemeriksaan[1294][76]" value="76"
+										onclick="paketPemeriksaan(76606652);">
+									Glukosa 2 Jam PP Stick<i> (Rp.
+										22.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll90606666"
+										name="id_pemeriksaan[1294][90]" value="90"
+										onclick="paketPemeriksaan(90606666);">
+									Glukosa 6 Fosfodehidrogenase<i> (Rp.
+										82.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll74606650"
+										name="id_pemeriksaan[1294][74]" value="74"
+										onclick="paketPemeriksaan(74606650);">
+									Glukosa Puasa Stick<i> (Rp.
+										22.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll77606653"
+										name="id_pemeriksaan[1294][77]" value="77"
+										onclick="paketPemeriksaan(77606653);">
+									Glukosa Sewaktu<i> (Rp. 22.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll78606654"
+										name="id_pemeriksaan[1294][78]" value="78"
+										onclick="paketPemeriksaan(78606654);">
+									Glukosa Sewaktu Stick<i> (Rp.
+										22.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll73606649"
+										name="id_pemeriksaan[1294][73]" value="73"
+										onclick="paketPemeriksaan(73606649);">
+									Glukosa puasa<i> (Rp. 22.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll92606668"
+										name="id_pemeriksaan[1294][92]" value="92"
+										onclick="paketPemeriksaan(92606668);">
+									HBA1C<i> (Rp. 181.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll71606647"
+										name="id_pemeriksaan[1294][71]" value="71"
+										onclick="paketPemeriksaan(71606647);">
+									HDL-Cholesterol<i> (Rp. 49.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll95606671"
+										name="id_pemeriksaan[1294][95]" value="95"
+										onclick="paketPemeriksaan(95606671);">
+									Kalium<i> (Rp. 12.320)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll96606672"
+										name="id_pemeriksaan[1294][96]" value="96"
+										onclick="paketPemeriksaan(96606672);">
+									Kalsium<i> (Rp. 12.320)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll85606661"
+										name="id_pemeriksaan[1294][85]" value="85"
+										onclick="paketPemeriksaan(85606661);">
+									LDH<i> (Rp. 82.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll72606648"
+										name="id_pemeriksaan[1294][72]" value="72"
+										onclick="paketPemeriksaan(72606648);">
+									LDL-Cholesterol<i> (Rp. 16.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll86606662"
+										name="id_pemeriksaan[1294][86]" value="86"
+										onclick="paketPemeriksaan(86606662);">
+									Lipase<i> (Rp. 77.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll91606667"
+										name="id_pemeriksaan[1294][91]" value="91"
+										onclick="paketPemeriksaan(91606667);">
+									Lipo protein Alfa/Beta<i> (Rp.
+										34.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll94606670"
+										name="id_pemeriksaan[1294][94]" value="94"
+										onclick="paketPemeriksaan(94606670);">
+									Natrium<i> (Rp. 12.320)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll64606640"
+										name="id_pemeriksaan[1294][64]" value="64"
+										onclick="paketPemeriksaan(64606640);">
+									SGOT<i> (Rp. 24.200)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll65606641"
+										name="id_pemeriksaan[1294][65]" value="65"
+										onclick="paketPemeriksaan(65606641);">
+									SGPT<i> (Rp. 24.200)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll88606664"
+										name="id_pemeriksaan[1294][88]" value="88"
+										onclick="paketPemeriksaan(88606664);">
+									TIBC<i> (Rp. 49.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll61606637"
+										name="id_pemeriksaan[1294][61]" value="61"
+										onclick="paketPemeriksaan(61606637);">
+									Total Bilirubin<i> (Rp. 24.200)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll58606634"
+										name="id_pemeriksaan[1294][58]" value="58"
+										onclick="paketPemeriksaan(58606634);">
+									Total Protein<i> (Rp. 24.200)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll69606645"
+										name="id_pemeriksaan[1294][69]" value="69"
+										onclick="paketPemeriksaan(69606645);">
+									Trigliserida<i> (Rp. 33.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll66606642"
+										name="id_pemeriksaan[1294][66]" value="66"
+										onclick="paketPemeriksaan(66606642);">
+									Ureum<i> (Rp. 24.200)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll83606659"
+										name="id_pemeriksaan[1294][83]" value="83"
+										onclick="paketPemeriksaan(83606659);">
+									Ureum Clearance<i> (Rp. 49.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll89606665"
+										name="id_pemeriksaan[1294][89]" value="89"
+										onclick="paketPemeriksaan(89606665);">
+									lipid Total<i> (Rp. 34.000)</i><br>
+								</div>
+							</div>
+						</div> <!-- col -->
+						<div class="col">
+							<div class="card accordion">
+								<center onclick="hideAndSeek(&#39;Demo1318&#39;)">
+									<h4><b>KIMIA KLINIK </b></h4>
+								</center>
+								<div class="panel" id="Demo1318" style="display: none;">
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll165617365"
+										name="id_pemeriksaan[1318][165]" value="165"
+										onclick="paketPemeriksaan(165617365);">
+									Hitung
+									jenis<i>Semua (Rp. 33.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll164606741"
+										name="id_pemeriksaan[1318][164]" value="164"
+										onclick="paketPemeriksaan(164606741);">
+									Jumlah
+									Sel<i> (Rp. 33.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll165606742"
+										name="id_pemeriksaan[1318][165]" value="165"
+										onclick="paketPemeriksaan(165606742);">
+									Hitung
+									jenis<i> (Rp. 33.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll166606743"
+										name="id_pemeriksaan[1318][166]" value="166"
+										onclick="paketPemeriksaan(166606743);">
+									Nonne/pandy<i> (Rp. 33.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll167606744"
+										name="id_pemeriksaan[1318][167]" value="167"
+										onclick="paketPemeriksaan(167606744);">
+									LCS
+									Paket (Sel, protein,glukosa)<i> (Rp. 93.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll168606745"
+										name="id_pemeriksaan[1318][168]" value="168"
+										onclick="paketPemeriksaan(168606745);">
+									Cairan
+									Pleura Paket<i> (Rp. 93.500)</i><br>
+								</div>
+							</div>
+						</div> <!-- col -->
+						<div class="col">
+							<div class="card accordion">
+								<center onclick="hideAndSeek(&#39;Demo1314&#39;)">
+									<h4><b>PROSESING JARINGAN </b></h4>
+								</center>
+								<div class="panel" id="Demo1314" style="display: none;">
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll13606561"
+										name="id_pemeriksaan[1314][13]" value="13"
+										onclick="paketPemeriksaan(13606561);">
+									Jaringan kecil 1 - 5 cm (1 - 5 cc)<i> (Rp.
+										224.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll18606567"
+										name="id_pemeriksaan[1314][18]" value="18"
+										onclick="paketPemeriksaan(18606567);">
+									VC/Potong beku/imprint<i> (Rp.
+										453.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll17606566"
+										name="id_pemeriksaan[1314][17]" value="17"
+										onclick="paketPemeriksaan(17606566);">
+									FNAB (prosesing slide)<i> (Rp.
+										100.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll16606565"
+										name="id_pemeriksaan[1314][16]" value="16"
+										onclick="paketPemeriksaan(16606565);">
+									Sputum 3x<i> (Rp. 100.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll15606563"
+										name="id_pemeriksaan[1314][15]" value="15"
+										onclick="paketPemeriksaan(15606563);">
+									Sitologi: Cairan
+									pleura/asites/sendi/urine/bilasan bronchus/singkatan<i> (Rp. 130.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll12606560"
+										name="id_pemeriksaan[1314][12]" value="12"
+										onclick="paketPemeriksaan(12606560);">
+									Jaringan besar &gt; 5 cm (&gt; 5 cc) atau
+									2 lokasi yang berbeda<i> (Rp. 275.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll19606568"
+										name="id_pemeriksaan[1314][19]" value="19"
+										onclick="paketPemeriksaan(19606568);">
+									FNAB (baca slide)<i> (Rp. 175.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll14606562"
+										name="id_pemeriksaan[1314][14]" value="14"
+										onclick="paketPemeriksaan(14606562);">
+									Pengulangan processing per slide<i> (Rp.
+										17.500)</i><br>
+								</div>
+							</div>
+						</div> <!-- col -->
+						<div class="col">
+							<div class="card accordion">
+								<center onclick="hideAndSeek(&#39;Demo1299&#39;)">
+									<h4><b>PARASITOLOGI </b></h4>
+								</center>
+								<div class="panel" id="Demo1299" style="display: none;">
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll384617616"
+										name="id_pemeriksaan[1299][384]" value="384"
+										onclick="paketPemeriksaan(384617616);">
+									Filaria
+									(Sediaan Darah Tebal)<i> (Rp. 36.300)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll384617613"
+										name="id_pemeriksaan[1299][384]" value="384"
+										onclick="paketPemeriksaan(384617613);">
+									Filaria
+									(Sediaan Darah Tebal)<i>Semua (Rp. 36.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll113606689"
+										name="id_pemeriksaan[1299][113]" value="113"
+										onclick="paketPemeriksaan(113606689);">
+									Hitung
+									jumlah telur cacing<i> (Rp. 27.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll112606688"
+										name="id_pemeriksaan[1299][112]" value="112"
+										onclick="paketPemeriksaan(112606688);">
+									Darah
+									samar<i> (Rp. 71.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll111606687"
+										name="id_pemeriksaan[1299][111]" value="111"
+										onclick="paketPemeriksaan(111606687);">
+									Feces
+									Rutin<i> (Rp. 33.000)</i><br>
+								</div>
+							</div>
+						</div> <!-- col -->
+						<div class="col">
+							<div class="card accordion">
+								<center onclick="hideAndSeek(&#39;Demo1302&#39;)">
+									<h4><b>SITOLOGI </b></h4>
+								</center>
+								<div class="panel" id="Demo1302" style="display: none;">
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll6606554"
+										name="id_pemeriksaan[1302][6]" value="6" onclick="paketPemeriksaan(6606554);">
+									FNAB
+									(pengambilan + baca slide)<i> (Rp.
+										450.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll7606555"
+										name="id_pemeriksaan[1302][7]" value="7" onclick="paketPemeriksaan(7606555);">
+									Pap's
+									smear<i> (Rp. 100.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll8606556"
+										name="id_pemeriksaan[1302][8]" value="8" onclick="paketPemeriksaan(8606556);">
+									Pap's
+									smear dengan tindakan<i> (Rp.
+										190.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll7606564"
+										name="id_pemeriksaan[1302][7]" value="7" onclick="paketPemeriksaan(7606564);">
+									Pap's
+									smear<i> (Rp. 85.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll10606558"
+										name="id_pemeriksaan[1302][10]" value="10"
+										onclick="paketPemeriksaan(10606558);">
+									Cairan pleura/asites/sendi/urine/bilasan
+									bronchus/singkatan<i> (Rp. 275.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll11606559"
+										name="id_pemeriksaan[1302][11]" value="11"
+										onclick="paketPemeriksaan(11606559);">
+									Scrapping/imprint/prozen secion pada waktu
+									operasi (VC)<i> (Rp. 900.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll9606557"
+										name="id_pemeriksaan[1302][9]" value="9" onclick="paketPemeriksaan(9606557);">
+									Sputum 1x / 3x<i> (Rp. 360.000)</i><br>
+								</div>
+							</div>
+						</div> <!-- col -->
+						<div class="col">
+							<div class="card accordion">
+								<center onclick="hideAndSeek(&#39;Demo1316&#39;)">
+									<h4><b>URINALISA </b></h4>
+								</center>
+								<div class="panel" id="Demo1316" style="display: none;">
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll385617908"
+										name="id_pemeriksaan[1316][385]" value="385"
+										onclick="paketPemeriksaan(385617908);">
+									Protein
+									Urine<i> (Rp. 12.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll115606691"
+										name="id_pemeriksaan[1316][115]" value="115"
+										onclick="paketPemeriksaan(115606691);">
+									HCG
+									Rapid tes<i> (Rp. 27.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll169606746"
+										name="id_pemeriksaan[1316][169]" value="169"
+										onclick="paketPemeriksaan(169606746);">
+									METHAMPETAMINE<i> (Rp. 44.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll170606747"
+										name="id_pemeriksaan[1316][170]" value="170"
+										onclick="paketPemeriksaan(170606747);">
+									COCAINE<i> (Rp. 44.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll171606748"
+										name="id_pemeriksaan[1316][171]" value="171"
+										onclick="paketPemeriksaan(171606748);">
+									MORPHINE<i> (Rp. 44.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll172606749"
+										name="id_pemeriksaan[1316][172]" value="172"
+										onclick="paketPemeriksaan(172606749);">
+									MARIYUANA<i> (Rp. 44.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll174606751"
+										name="id_pemeriksaan[1316][174]" value="174"
+										onclick="paketPemeriksaan(174606751);">
+									BENZODIAPINE<i> (Rp. 44.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll175606752"
+										name="id_pemeriksaan[1316][175]" value="175"
+										onclick="paketPemeriksaan(175606752);">
+									TES
+									NARKOBA PAKET 3 INDIKATOR<i> (Rp. 120.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll176606753"
+										name="id_pemeriksaan[1316][176]" value="176"
+										onclick="paketPemeriksaan(176606753);">
+									TES
+									NARKOBA PAKET 5 INDIKATOR<i> (Rp. 250.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll177606754"
+										name="id_pemeriksaan[1316][177]" value="177"
+										onclick="paketPemeriksaan(177606754);">
+									TES
+									NARKOBA PAKET 6 INDIKATOR<i> (Rp. 250.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll178606755"
+										name="id_pemeriksaan[1316][178]" value="178"
+										onclick="paketPemeriksaan(178606755);">
+									Plebotomi<i> (Rp. 165.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll180606757"
+										name="id_pemeriksaan[1316][180]" value="180"
+										onclick="paketPemeriksaan(180606757);">
+									Titipan
+									Darah/Pasien<i> (Rp. 22.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll181606759"
+										name="id_pemeriksaan[1316][181]" value="181"
+										onclick="paketPemeriksaan(181606759);">
+									Tes
+									Silang Saline<i> (Rp. 33.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll182606760"
+										name="id_pemeriksaan[1316][182]" value="182"
+										onclick="paketPemeriksaan(182606760);">
+									Tes
+									Coombs Direk dan Indirek<i> (Rp. 715.000)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll110606686"
+										name="id_pemeriksaan[1316][110]" value="110"
+										onclick="paketPemeriksaan(110606686);">
+									SEDIMEN<i> (Rp. 16.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll183606761"
+										name="id_pemeriksaan[1316][183]" value="183"
+										onclick="paketPemeriksaan(183606761);">
+									Cross
+									Match<i> (Rp. 82.500)</i><br>
+
+
+									<input type="checkbox" class="pemeriksaan" id="checkAll109606685"
+										name="id_pemeriksaan[1316][109]" value="109"
+										onclick="paketPemeriksaan(109606685);">
+									URINE
+									RUTIN PAKET<i> (Rp. 27.500)</i><br>
+								</div>
+							</div>
+						</div> <!-- col -->
+					</div> <!-- exam-grid -->
+					<div class="diagnosa-section">
+						<label class="form-label">Diagnosa Pasien* </label>
+						<textarea name="catatan" id="catatan" class="form-control">CONTOH BAE</textarea>
+					</div>
+
+					<div class="container-fluid p-0 card-pa-wrapper">
+						<div class="card-pa">
+
+							<div class="card-pa-header">
+								<span class="badge-pa">INFORMASI HISTOPATOLOGI / PATOLOGI ANATOMI</span>
+							</div>
+
+							<div class="alert-info">
+								&#9432; Wajib diisi untuk pemeriksaan <strong>Histopatologi</strong>,
+								<strong>Sitologi</strong>, atau <strong>Prosesing Jaringan</strong>.
+							</div>
+
+							<div class="row g-2 mb-2">
+								<div class="col-6">
+									<label class="form-label">No. PA</label>
+									<input type="text" name="pa_no_pa" placeholder="Nomor PA" class="form-control">
+								</div>
+								<div class="col-6">
+									<label class="form-label">Tanggal Diterima</label>
+									<input type="date" name="pa_tgl_diterima" placeholder="" class="form-control">
+								</div>
+							</div>
+
+							<hr class="hr-light my-3">
+
+							<div class="fw-bold text-primary border-bottom pb-1 mb-3">INFORMASI KLINIS</div>
+
+							<div class="row g-2 mb-3">
+								<div class="col-6">
+									<label class="form-label">Keterangan Klinik <span
+											class="text-danger">*</span></label>
+									<textarea name="pa_keterangan_klinik" rows="5" class="form-control"
+										placeholder="Riwayat penyakit, terapi, kondisi klinis..."></textarea>
+								</div>
+								<div class="col-6">
+									<label class="form-label">Diagnosa Klinik <span class="text-danger">*</span> <span
+											class="text-muted small">(diagnosa sementara)</span></label>
+									<textarea name="pa_diagnosa_klinik" rows="5" class="form-control"
+										placeholder="Contoh: Susp. Karsinoma mammae kanan"></textarea>
+								</div>
+							</div>
+
+							<div class="row g-2 mb-3">
+								<div class="col-12">
+									<label class="form-label">Lokasi Jaringan / Organ</label>
+									<input type="text" name="pa_lokasi_jaringan" class="form-control"
+										placeholder="Contoh: Payudara kanan kuadran atas luar">
+								</div>
+							</div>
+
+							<hr class="hr-light my-3">
+
+							<div class="fw-bold text-primary border-bottom pb-1 mb-3">INFORMASI SPESIMEN</div>
+
+							<div class="row g-2 mb-3">
+								<div class="col-6">
+									<div class="fw-bold mb-2">Cara Pengambilan</div>
+									<div class="row row-cols-2 g-1">
+										<label class="form-check"><input type="checkbox" name="pa_spesimen[]"
+												value="biopsi"> Biopsi</label>
+										<label class="form-check"><input type="checkbox" name="pa_spesimen[]"
+												value="operasi"> Operasi</label>
+										<label class="form-check"><input type="checkbox" name="pa_spesimen[]"
+												value="biopsi_aspirasi"> Aspirasi</label>
+										<label class="form-check"><input type="checkbox" name="pa_spesimen[]"
+												value="cairan"> Cairan</label>
+										<label class="form-check"><input type="checkbox" name="pa_spesimen[]"
+												value="kerokan"> Kerokan</label>
+										<label class="form-check"><input type="checkbox" name="pa_spesimen[]"
+												value="sekret"> Sekret</label>
+										<label class="form-check"><input type="checkbox" name="pa_spesimen[]"
+												value="apusan"> Apusan</label>
 									</div>
-									<div class="pa-col pa-col-6 pa-hf">
-										<label class="pa-label">No. PA Sebelumnya</label>
-										<input type="text" name="pa_no_pa_sebelum"
-											placeholder="Nomor hasil PA sebelumnya" disabled>
+								</div>
+								<div class="col-6 pa-fk">
+									<div class="fw-bold mb-2">Cairan Fiksasi</div>
+									<div class="d-flex flex-column gap-1">
+										<label class="form-check"><input type="checkbox" name="pa_fiksasi[]"
+												value="formalin"> Formalin 10%</label>
+										<label class="form-check"><input type="checkbox" name="pa_fiksasi[]"
+												value="alkohol70"> Alkohol 70%</label>
+										<label class="form-check"><input type="checkbox" name="pa_fiksasi[]"
+												value="alkohol90"> Alkohol 90%</label>
 									</div>
 								</div>
 							</div>
-						</div>
 
-					</div> <!-- card-pa-body -->
-				</div> <!-- card-pa -->
-				</div> <!-- container-pa -->
+							<hr class="hr-light my-3">
 
-				<input type="hidden" name="id_kelas" value="963">
-			</div>
+							<div class="fw-bold text-primary border-bottom pb-1 mb-3">RIWAYAT PASIEN</div>
+
+							<div class="pa-ob mb-3">
+								<span class="fw-bold mb-2 d-block">Riwayat Obstetri <span
+										class="badge badge-secondary">Pasien Wanita</span></span>
+								<div class="row g-2">
+									<div class="col-2">
+										<label class="form-label">Tanggal Haid</label>
+										<input type="date" name="pa_haid_terakhir" class="form-control">
+									</div>
+									<div class="col-1">
+										<label class="form-label">G</label>
+										<input type="number" name="pa_gravida" min="0" placeholder="0"
+											class="form-control">
+									</div>
+									<div class="col-1">
+										<label class="form-label">P</label>
+										<input type="number" name="pa_para" min="0" placeholder="0"
+											class="form-control">
+									</div>
+									<div class="col-1">
+										<label class="form-label">A</label>
+										<input type="number" name="pa_abortus" min="0" placeholder="0"
+											class="form-control">
+									</div>
+									<div class="col-3">
+										<label class="form-label">Kontrasepsi</label>
+										<select name="pa_kontrasepsi" class="form-select">
+											<option value="">- Pilih -</option>
+											<option>IUD</option>
+											<option>Pil KB</option>
+											<option>Suntik</option>
+											<option>Implant</option>
+											<option>Tubektomi</option>
+											<option>Lainnya</option>
+										</select>
+									</div>
+								</div>
+							</div>
+
+							<hr class="hr-light my-3">
+
+							<div class="fw-bold mb-2">Riwayat Pemeriksaan PA</div>
+							<div class="mb-2">
+								<span class="form-check"><input type="radio" name="pa_pernah" value="Ya"> Ya</span>
+								<span class="form-check"><input type="radio" name="pa_pernah" value="Tidak" checked>
+									Tidak</span>
+							</div>
+							<div class="row g-2 pa-riwayat-row">
+								<div class="col-6 pa-hf">
+									<label class="form-label">Tanggal Pemeriksaan</label>
+									<input type="date" name="pa_tanggal_periksa" disabled class="form-control">
+								</div>
+								<div class="col-6 pa-hf">
+									<label class="form-label">No. PA Sebelumnya</label>
+									<input type="text" name="pa_no_pa_sebelum" placeholder="Nomor hasil PA sebelumnya"
+										disabled class="form-control">
+								</div>
+							</div>
+
+						</div> <!-- card-pa -->
+					</div> <!-- container-fluid -->
+
+					<input type="hidden" name="id_kelas" value="963">
+				</div>
 		</form>
-		<div class="field-group" style="clear: left">
+		<div class="field-group">
 			<!-- <input type="button" id="simpan" value="Simpan" name="save" class="tombol" onclick="simpan_data()"  /> -->
 			<div id="simpan_hide">
 				<button type="button" class="btn btn-success" onclick="simpan_data()"><i class="fa fa-save"></i> Simpan
@@ -2791,14 +2827,12 @@
 			// });
 			function hideAndSeek(id) {
 				var x = document.getElementById(id);
-				// console.log(x);
-
 				if ($('#' + id).attr('style') == 'display: none;') {
 					$('#' + id).show();
 				} else {
 					$('#' + id).hide();
-					// x.className = x.className.show();
 				}
+				$('#' + id).closest('.card.accordion').toggleClass('active');
 			}
 
 			function paketPemeriksaan(id) {
@@ -2884,7 +2918,27 @@
 					paCheckFiksasi();
 				});
 				paCheckFiksasi();
-			});
+
+				$('.panel').each(function () {
+					var $panel = $(this);
+					var $list = $('<div class="exam-list"></div>');
+					$panel.find('input.pemeriksaan').each(function () {
+						var $cb = $(this);
+						var text = '';
+						var node = $cb[0].nextSibling;
+						while (node && !(node.nodeType === 1 && node.nodeName === 'INPUT' && $(node).hasClass('pemeriksaan'))) {
+							if (node.nodeType === 3) {
+								text += node.textContent;
+							} else if (node.nodeType === 1 && node.nodeName !== 'BR') {
+								text += node.outerHTML;
+							}
+							node = node.nextSibling;
+						}
+						text = text.replace(/\s+/g, ' ').trim();
+						$list.append('<div class="exam-item">' + $cb.prop('outerHTML') + ' ' + text + '</div>');
+					});
+					$panel.empty().append($list);
+				});
 		</script>
 	</div>
 	<div id="ui-datepicker-div"
@@ -3087,7 +3141,7 @@
 		<div class="leafribbon" style="display: block;">
 			<div class="assetnav" id="box-181">
 				<div id="searchBox">
-					<input type="text" id="search181" class="form-control"
+					<input type="text" id="search181"
 						onkeyup="searchMenu(&#39;search181&#39;, &#39;asseticon-181&#39;)" placeholder="Search menu ..">
 				</div>
 
@@ -3202,7 +3256,7 @@
 			</div>
 			<div class="assetnav" id="box-4">
 				<div id="searchBox">
-					<input type="text" id="search4" class="form-control"
+					<input type="text" id="search4"
 						onkeyup="searchMenu(&#39;search4&#39;, &#39;asseticon-4&#39;)" placeholder="Search menu ..">
 				</div>
 
@@ -6321,7 +6375,7 @@
 			</div>
 			<div class="assetnav" id="box-442">
 				<div id="searchBox">
-					<input type="text" id="search442" class="form-control"
+					<input type="text" id="search442"
 						onkeyup="searchMenu(&#39;search442&#39;, &#39;asseticon-442&#39;)" placeholder="Search menu ..">
 				</div>
 
@@ -6689,290 +6743,290 @@
 
 	<script language="javascript">
 
-		function setFocus(target) {
-			$(target).focus();
-			console.log(target);
-		}
-
-		$(document).ready(function () {
-			var s = (Math.floor(Math.random() * 15) + 0);
-			// var a=(Math.floor(Math.random() * 2) + 1);
-			var v = 5;
-			element = ['div', 'input', 'button', 'radio', 'select', 'a', 'li', 'table', 'tr', 'td'];
-			var cek = element[Math.floor(Math.random() * element.length)];
-			// console.log(element);
-			var cek1 = s == v;
-			if (s == v) {
-				$(cek).addClass('cols');
-			}
-			// console.log(v+'-'+s+'='+cek+'-'+cek1);
-		});
-
-		function searchMenu(searchForm, target) {
-			// Declare variables
-			var input, filter, ul, li, a, i, txtValue;
-			input = document.getElementById(searchForm);
-			filter = input.value.toUpperCase();
-			ul = document.getElementById(target);
-			li = ul.getElementsByTagName('li');
-
-			// Loop through all list items, and hide those who don't match the search query
-			for (i = 0; i < li.length; i++) {
-				a = li[i].getElementsByTagName("center")[0];
-				txtValue = a.textContent || a.innerText;
-				if (txtValue.toUpperCase().indexOf(filter) > -1) {
-					li[i].style.display = "";
-				} else {
-					li[i].style.display = "none";
+				function setFocus(target) {
+					$(target).focus();
+					console.log(target);
 				}
-			}
-		}
-		$('#notif-units').click(
-			function () {
-				$('.modalnotif').toggle();
-				if ($('.modalnotif').css('display') != 'none') {
-					$('#load').show();
-					$.ajax({
-						url: "/notifikasi/unit?tipe=show-notif-visit",
-						dataType: "json",
-						success: function (data) {
-							$('#load').hide();
-							var notif_aktif = '';
-							console.log(data.aktif);
-							var last = 0;
-							$(data.aktif).each(function (index, item) {
 
-								notif_aktif += '<li> Pesan dari Casemix : untuk NORM (' + item.NORM + ')  ' + item.PESAN + ` Tanggal Kunjungan ${item.WAKTU_KUNJUNGAN}</li>`;
+				$(document).ready(function () {
+					var s = (Math.floor(Math.random() * 15) + 0);
+					// var a=(Math.floor(Math.random() * 2) + 1);
+					var v = 5;
+					element = ['div', 'input', 'button', 'radio', 'select', 'a', 'li', 'table', 'tr', 'td'];
+					var cek = element[Math.floor(Math.random() * element.length)];
+					// console.log(element);
+					var cek1 = s == v;
+					if (s == v) {
+						$(cek).addClass('cols');
+					}
+					// console.log(v+'-'+s+'='+cek+'-'+cek1);
+				});
 
+				function searchMenu(searchForm, target) {
+					// Declare variables
+					var input, filter, ul, li, a, i, txtValue;
+					input = document.getElementById(searchForm);
+					filter = input.value.toUpperCase();
+					ul = document.getElementById(target);
+					li = ul.getElementsByTagName('li');
+
+					// Loop through all list items, and hide those who don't match the search query
+					for (i = 0; i < li.length; i++) {
+						a = li[i].getElementsByTagName("center")[0];
+						txtValue = a.textContent || a.innerText;
+						if (txtValue.toUpperCase().indexOf(filter) > -1) {
+							li[i].style.display = "";
+						} else {
+							li[i].style.display = "none";
+						}
+					}
+				}
+				$('#notif-units').click(
+					function () {
+						$('.modalnotif').toggle();
+						if ($('.modalnotif').css('display') != 'none') {
+							$('#load').show();
+							$.ajax({
+								url: "/notifikasi/unit?tipe=show-notif-visit",
+								dataType: "json",
+								success: function (data) {
+									$('#load').hide();
+									var notif_aktif = '';
+									console.log(data.aktif);
+									var last = 0;
+									$(data.aktif).each(function (index, item) {
+
+										notif_aktif += '<li> Pesan dari Casemix : untuk NORM (' + item.NORM + ')  ' + item.PESAN + ` Tanggal Kunjungan ${item.WAKTU_KUNJUNGAN}</li>`;
+
+									});
+
+									var notif_terbaca = '<li><center>Sudah terbaca</center></li>';
+
+									$(data.terbaca).each(function (index, item) {
+										notif_terbaca += '<li>' + item.PESAN + ' <i>waktu: ' + item.WAKTU + '</i>' + '</li>'
+									})
+
+									if (data.aktif.length > 0) {
+										$('#tandai').show();
+									} else {
+										$('#tandai').hide();
+									}
+									console.log(notif_aktif);
+									$('#notif-unit-aktif').html(notif_aktif);
+									// $('#notif-unit-terbaca').html(notif_terbaca);
+								},
+								error: function (data) {
+									console.log(data);
+								}
 							});
-
-							var notif_terbaca = '<li><center>Sudah terbaca</center></li>';
-
-							$(data.terbaca).each(function (index, item) {
-								notif_terbaca += '<li>' + item.PESAN + ' <i>waktu: ' + item.WAKTU + '</i>' + '</li>'
-							})
-
-							if (data.aktif.length > 0) {
-								$('#tandai').show();
-							} else {
-								$('#tandai').hide();
-							}
-							console.log(notif_aktif);
-							$('#notif-unit-aktif').html(notif_aktif);
-							// $('#notif-unit-terbaca').html(notif_terbaca);
-						},
-						error: function (data) {
-							console.log(data);
 						}
-					});
-				}
-			})
-		$('.closenotif').click(function () {
-			$('.modalnotif').hide();
-		})
-		//=======================================================================================================================
-		//==================================================END PROSES FIELD DIALOG TERBANG ANTRIAN===============================
-		//=======================================================================================================================
-
-		// $(document).ready(function() {
-		// 	$('#notif-unit').click(
-		// 		function() {
-		// 			$('.modalnotif').toggle();
-		// 			if ($('.modalnotif').css('display') != 'none') {
-		// 				$.ajax({
-		// 					url: "?tipe=show-notif",
-		// 					dataType: "json",
-		// 					success: function(data) {
-		// 						var notif_aktif = '';
-		// 						var last = 0;
-		// 						$(data.aktif).each(function(index, item) {
-		// 							if (last === 0) {
-		// 								last = item.ID
-		// 							}
-		// 							notif_aktif += '<li>' + item.PESAN + ' <i>waktu: ' + item.WAKTU + '</i>' + '</li>'
-		// 						})
-		// 						var notif_terbaca = '';
-		// 						$(data.terbaca).each(function(index, item) {
-		// 							notif_terbaca += '<li>' + item.PESAN + ' <i>waktu: ' + item.WAKTU + '</i>' + '</li>'
-		// 						})
-		// 						if (data.aktif.length > 0) {
-		// 							$('#tandai').show();
-		// 							$('#tandai').attr('data-last', last)
-		// 						} else {
-		// 							$('#tandai').hide();
-		// 						}
-		// 						$('#notif-unit-aktif').html(notif_aktif);
-		// 						$('#notif-unit-terbaca').html(notif_terbaca);
-		// 					},
-		// 					error: function(data) {
-		// 						console.log(data);
-		// 					}
-		// 				});
-		// 			}
-		// 		})
-		// 	$('.closenotif').click(function() {
-		// 		$('.modalnotif').hide();
-		// 	})
-		$('#tandai').click(function () {
-			$.ajax({
-				url: "/notifikasi/unit?tipe=terbaca&last_id=" + $(this).attr('data-last'),
-				dataType: "json",
-				success: function (data) {
+					})
+				$('.closenotif').click(function () {
 					$('.modalnotif').hide();
+				})
+				//=======================================================================================================================
+				//==================================================END PROSES FIELD DIALOG TERBANG ANTRIAN===============================
+				//=======================================================================================================================
+
+				// $(document).ready(function() {
+				// 	$('#notif-unit').click(
+				// 		function() {
+				// 			$('.modalnotif').toggle();
+				// 			if ($('.modalnotif').css('display') != 'none') {
+				// 				$.ajax({
+				// 					url: "?tipe=show-notif",
+				// 					dataType: "json",
+				// 					success: function(data) {
+				// 						var notif_aktif = '';
+				// 						var last = 0;
+				// 						$(data.aktif).each(function(index, item) {
+				// 							if (last === 0) {
+				// 								last = item.ID
+				// 							}
+				// 							notif_aktif += '<li>' + item.PESAN + ' <i>waktu: ' + item.WAKTU + '</i>' + '</li>'
+				// 						})
+				// 						var notif_terbaca = '';
+				// 						$(data.terbaca).each(function(index, item) {
+				// 							notif_terbaca += '<li>' + item.PESAN + ' <i>waktu: ' + item.WAKTU + '</i>' + '</li>'
+				// 						})
+				// 						if (data.aktif.length > 0) {
+				// 							$('#tandai').show();
+				// 							$('#tandai').attr('data-last', last)
+				// 						} else {
+				// 							$('#tandai').hide();
+				// 						}
+				// 						$('#notif-unit-aktif').html(notif_aktif);
+				// 						$('#notif-unit-terbaca').html(notif_terbaca);
+				// 					},
+				// 					error: function(data) {
+				// 						console.log(data);
+				// 					}
+				// 				});
+				// 			}
+				// 		})
+				// 	$('.closenotif').click(function() {
+				// 		$('.modalnotif').hide();
+				// 	})
+				$('#tandai').click(function () {
 					$.ajax({
-						url: "/notifikasi/unit?tipe=tipe=total",
+						url: "/notifikasi/unit?tipe=terbaca&last_id=" + $(this).attr('data-last'),
 						dataType: "json",
 						success: function (data) {
-							$('#jumlah-notif').html(data.total);
-							if (data.total > 0) {
-								$('#jumlah-notif').css('background-color', '#f00');
-							} else {
-								$('#jumlah-notif').css('background-color', '#cccccc');
-							}
+							$('.modalnotif').hide();
+							$.ajax({
+								url: "/notifikasi/unit?tipe=tipe=total",
+								dataType: "json",
+								success: function (data) {
+									$('#jumlah-notif').html(data.total);
+									if (data.total > 0) {
+										$('#jumlah-notif').css('background-color', '#f00');
+									} else {
+										$('#jumlah-notif').css('background-color', '#cccccc');
+									}
+								},
+								error: function (data) {
+									console.log(data);
+								}
+							});
+							console.log(data);
 						},
 						error: function (data) {
+							$('.modalnotif').hide();
+							alert('Gagal mengupdate');
 							console.log(data);
 						}
 					});
-					console.log(data);
-				},
-				error: function (data) {
-					$('.modalnotif').hide();
-					alert('Gagal mengupdate');
-					console.log(data);
-				}
-			});
-		})
-		// 	var footer = '<div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="dialog_footer"></div>';
-		// 	$("#dialog").dialog({
-		// 		autoOpen: false,
-		// 		modal: false,
-		// 		width: '600',
-		// 		height: 'auto',
-		// 		show: 'blind',
-		// 		hide: 'explode',
-		// 		dialogClass: 'help',
-		// 		create: function() {
-		// 			$(".help").append(footer);
-		// 		}
-		// 	});
+				})
+				// 	var footer = '<div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="dialog_footer"></div>';
+				// 	$("#dialog").dialog({
+				// 		autoOpen: false,
+				// 		modal: false,
+				// 		width: '600',
+				// 		height: 'auto',
+				// 		show: 'blind',
+				// 		hide: 'explode',
+				// 		dialogClass: 'help',
+				// 		create: function() {
+				// 			$(".help").append(footer);
+				// 		}
+				// 	});
 
-		// 	$("#dialog_unit").dialog({
-		// 		autoOpen: false,
-		// 		modal: false,
-		// 		width: '600',
-		// 		height: 'auto',
-		// 		show: 'blind',
-		// 		hide: 'explode',
-		// 		dialogClass: 'help',
-		// 		create: function() {
-		// 			$(".help").append(footer);
-		// 		}
-		// 	});
-		// 	var footer_ri = '<div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="notifikasi_ri_modal_footer"></div>';
-		// 	$("#notifikasi_ri_modal").dialog({
-		// 		autoOpen: false,
-		// 		modal: false,
-		// 		width: '600',
-		// 		height: 'auto',
-		// 		show: 'blind',
-		// 		hide: 'explode',
-		// 		dialogClass: 'help2',
-		// 		create: function() {
-		// 			$(".help2").append(footer_ri);
-		// 		}
-		// 	});
-		// 	var footer_ri = '<div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="notifikasi_obat_modal_footer"></div>';
-		// 	$("#notifikasi_obat_modal").dialog({
-		// 		autoOpen: false,
-		// 		modal: false,
-		// 		width: '600',
-		// 		height: 'auto',
-		// 		show: 'blind',
-		// 		hide: 'explode',
-		// 		dialogClass: 'help',
-		// 		create: function() {
-		// 			$(".help").append(footer_ri);
-		// 		}
-		// 	});
+				// 	$("#dialog_unit").dialog({
+				// 		autoOpen: false,
+				// 		modal: false,
+				// 		width: '600',
+				// 		height: 'auto',
+				// 		show: 'blind',
+				// 		hide: 'explode',
+				// 		dialogClass: 'help',
+				// 		create: function() {
+				// 			$(".help").append(footer);
+				// 		}
+				// 	});
+				// 	var footer_ri = '<div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="notifikasi_ri_modal_footer"></div>';
+				// 	$("#notifikasi_ri_modal").dialog({
+				// 		autoOpen: false,
+				// 		modal: false,
+				// 		width: '600',
+				// 		height: 'auto',
+				// 		show: 'blind',
+				// 		hide: 'explode',
+				// 		dialogClass: 'help2',
+				// 		create: function() {
+				// 			$(".help2").append(footer_ri);
+				// 		}
+				// 	});
+				// 	var footer_ri = '<div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="notifikasi_obat_modal_footer"></div>';
+				// 	$("#notifikasi_obat_modal").dialog({
+				// 		autoOpen: false,
+				// 		modal: false,
+				// 		width: '600',
+				// 		height: 'auto',
+				// 		show: 'blind',
+				// 		hide: 'explode',
+				// 		dialogClass: 'help',
+				// 		create: function() {
+				// 			$(".help").append(footer_ri);
+				// 		}
+				// 	});
 
-		// 	$("#d_antrian").click(function() {
-		// 		var footer = '<div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="dialog_footer"></div>';
-		// 		$("#dialog").dialog({
-		// 			autoOpen: false,
-		// 			modal: false,
-		// 			width: '600',
-		// 			height: 'auto',
-		// 			show: 'blind',
-		// 			hide: 'explode',
-		// 			dialogClass: 'help',
-		// 			create: function() {
-		// 				$(".help").append(footer);
-		// 			}
-		// 		});
-		// 		$("#dialog").dialog("open");
-		// 		return false;
-		// 	});
+				// 	$("#d_antrian").click(function() {
+				// 		var footer = '<div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="dialog_footer"></div>';
+				// 		$("#dialog").dialog({
+				// 			autoOpen: false,
+				// 			modal: false,
+				// 			width: '600',
+				// 			height: 'auto',
+				// 			show: 'blind',
+				// 			hide: 'explode',
+				// 			dialogClass: 'help',
+				// 			create: function() {
+				// 				$(".help").append(footer);
+				// 			}
+				// 		});
+				// 		$("#dialog").dialog("open");
+				// 		return false;
+				// 	});
 
-		// 	$("#d_antrian_unit").click(function() {
-		// 		var footer = '<div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="dialog_footer"></div>';
-		// 		$("#dialog_unit").dialog({
-		// 			autoOpen: false,
-		// 			modal: false,
-		// 			width: '600',
-		// 			height: 'auto',
-		// 			show: 'blind',
-		// 			hide: 'explode',
-		// 			dialogClass: 'help',
-		// 			create: function() {
-		// 				$(".help").append(footer);
-		// 			}
-		// 		});
-		// 		$("#dialog_unit").dialog("open");
-		// 		return false;
-		// 	});
+				// 	$("#d_antrian_unit").click(function() {
+				// 		var footer = '<div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="dialog_footer"></div>';
+				// 		$("#dialog_unit").dialog({
+				// 			autoOpen: false,
+				// 			modal: false,
+				// 			width: '600',
+				// 			height: 'auto',
+				// 			show: 'blind',
+				// 			hide: 'explode',
+				// 			dialogClass: 'help',
+				// 			create: function() {
+				// 				$(".help").append(footer);
+				// 			}
+				// 		});
+				// 		$("#dialog_unit").dialog("open");
+				// 		return false;
+				// 	});
 
-		// 	$("#notifikasi_ri").click(function() {
-		// 		var footer_ri = '<div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="notifikasi_ri_modal_footer"></div>';
-		// 		$("#notifikasi_ri_modal").dialog({
-		// 			autoOpen: false,
-		// 			modal: false,
-		// 			width: '600',
-		// 			height: 'auto',
-		// 			show: 'blind',
-		// 			hide: 'explode',
-		// 			dialogClass: 'help2',
-		// 			create: function() {
-		// 				$(".help2").append(footer_ri);
-		// 			}
-		// 		});
-		// 		$("#notifikasi_ri_modal").dialog("open");
-		// 		return false;
-		// 	});
-		// 	$("#notifikasi_obat").click(function() {
-		// 		var footer_ri = '<div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="notifikasi_obat_modal_footer"></div>';
-		// 		$("#notifikasi_obat_modal").dialog({
-		// 			autoOpen: false,
-		// 			modal: false,
-		// 			width: '600',
-		// 			height: 'auto',
-		// 			show: 'blind',
-		// 			hide: 'explode',
-		// 			dialogClass: 'help',
-		// 			create: function() {
-		// 				$(".help").append(footer_ri);
-		// 			}
-		// 		});
-		// 		$("#notifikasi_obat_modal").dialog("open");
-		// 		return false;
-		// 	});
+				// 	$("#notifikasi_ri").click(function() {
+				// 		var footer_ri = '<div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="notifikasi_ri_modal_footer"></div>';
+				// 		$("#notifikasi_ri_modal").dialog({
+				// 			autoOpen: false,
+				// 			modal: false,
+				// 			width: '600',
+				// 			height: 'auto',
+				// 			show: 'blind',
+				// 			hide: 'explode',
+				// 			dialogClass: 'help2',
+				// 			create: function() {
+				// 				$(".help2").append(footer_ri);
+				// 			}
+				// 		});
+				// 		$("#notifikasi_ri_modal").dialog("open");
+				// 		return false;
+				// 	});
+				// 	$("#notifikasi_obat").click(function() {
+				// 		var footer_ri = '<div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="notifikasi_obat_modal_footer"></div>';
+				// 		$("#notifikasi_obat_modal").dialog({
+				// 			autoOpen: false,
+				// 			modal: false,
+				// 			width: '600',
+				// 			height: 'auto',
+				// 			show: 'blind',
+				// 			hide: 'explode',
+				// 			dialogClass: 'help',
+				// 			create: function() {
+				// 				$(".help").append(footer_ri);
+				// 			}
+				// 		});
+				// 		$("#notifikasi_obat_modal").dialog("open");
+				// 		return false;
+				// 	});
 
-		// 	$(".ui-dialog").css({
-		// 		position: 'absolute',
-		// 	});
+				// 	$(".ui-dialog").css({
+				// 		position: 'absolute',
+				// 	});
 
-		// })
-		// untuk modal
+				// })
+				// untuk modal
 	</script>
 	<noscript>
 		<div class="windowsjavascript">
@@ -6983,4 +7037,5 @@
 	<script
 		type="text/javascript">window.NREUM || (NREUM = {}); NREUM.info = { "beacon": "bam.nr-data.net", "licenseKey": "NRJS-2cbebb565f8ac011b54", "applicationID": "1055944720", "transactionName": "MlNQNUAFWUEEBhcKDAsZZxNbS15cAQAbTRMNRg==", "queueTime": 0, "applicationTime": 746, "atts": "HhRTQwgfSk8=", "errorBeacon": "bam.nr-data.net", "agent": "" }</script>
 </body>
+
 </html>

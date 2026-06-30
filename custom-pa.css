@@ -1,0 +1,857 @@
+/* ============================================
+    custom-pa.css
+    SIMRS Morbis — Permintaan Laboratorium
+    ============================================ */
+
+/* ---------- CSS Variables ---------- */
+:root {
+  --pa-primary: #1a365d;
+  --pa-teal: #5f9ea0;
+  --pa-teal-hover: #4a8082;
+  --pa-success: #16a34a;
+  --pa-secondary: #6c757d;
+  --pa-border: #e2e8f0;
+  --pa-bg: #f8fafc;
+  --pa-card: #ffffff;
+  --pa-font: 'Poppins', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --pa-body-size: 16px;
+  --pa-radius: 8px;
+  --pa-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --pa-shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --pa-shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+/* ---------- Reset & Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  font-family: var(--pa-font);
+  font-size: var(--pa-body-size);
+  line-height: 1.6;
+  color: #334155;
+  background: var(--pa-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Grid System ---------- */
+.container-fluid { width: 100%; }
+.row { display: flex; flex-wrap: wrap; }
+.row > * { padding: 0 8px; box-sizing: border-box; }
+
+.col-1  { flex: 0 0 8.33%;  max-width: 8.33%; }
+.col-2  { flex: 0 0 16.666%; max-width: 16.666%; }
+.col-3  { flex: 0 0 25%;     max-width: 25%; }
+.col-4  { flex: 0 0 33.333%; max-width: 33.333%; }
+.col-6  { flex: 0 0 50%;     max-width: 50%; }
+.col-12 { flex: 0 0 100%;    max-width: 100%; }
+
+.g-1 > * { padding: 4px; }
+.g-2 > * { padding: 8px; }
+.g-3 > * { padding: 12px; }
+.gap-1   { gap: 4px; }
+
+.row-cols-1 > * { flex: 0 0 100%; max-width: 100%; }
+.row-cols-2 > * { flex: 0 0 50%;  max-width: 50%; }
+.row-cols-4 > * { flex: 0 0 25%;  max-width: 25%; }
+
+/* ---------- Typography ---------- */
+.fw-bold      { font-weight: 700 !important; }
+.fw-semibold   { font-weight: 600 !important; }
+.fw-medium    { font-weight: 500 !important; }
+.small         { font-size: 12px !important; }
+
+/* Font size utilities (px) */
+.fs-11 { font-size: 11px !important; }
+.fs-12 { font-size: 12px !important; }
+.fs-13 { font-size: 13px !important; }
+.fs-14 { font-size: 14px !important; }
+.fs-15 { font-size: 15px !important; }
+.fs-16 { font-size: 16px !important; }
+.fs-18 { font-size: 18px !important; }
+.fs-20 { font-size: 20px !important; }
+
+/* Color utilities */
+.text-primary  { color: var(--pa-primary) !important; }
+.text-teal     { color: var(--pa-teal) !important; }
+.text-danger   { color: #c9302c !important; font-weight: 700; }
+.text-body     { color: #334155 !important; }
+.text-gray     { color: #64748b !important; }
+.text-muted    { color: #8a9aaa !important; }
+.text-dark     { color: #1e293b !important; }
+.text-white    { color: #fff !important; }
+.text-center   { text-align: center !important; }
+.text-uppercase { text-transform: uppercase !important; }
+.text-nowrap   { white-space: nowrap !important; }
+
+/* Heading scale */
+h1, .h1 { font-size: 28px; font-weight: 700; color: var(--pa-primary); }
+h2, .h2 { font-size: 24px; font-weight: 700; color: var(--pa-primary); }
+h3, .h3 { font-size: 20px; font-weight: 600; color: var(--pa-primary); }
+h4, .h4 { font-size: 18px; font-weight: 600; color: #1e293b; }
+h5, .h5 { font-size: 16px; font-weight: 600; color: #1e293b; }
+h6, .h6 { font-size: 14px; font-weight: 600; color: #1e293b; }
+
+/* ---------- Main Container ---------- */
+.main {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ---------- Watermark ---------- */
+.watermark {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.03;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y="50" font-size="80" fill="%231a365d" text-anchor="middle">SIMRS</text></svg>') repeat;
+  background-size: 200px 200px;
+}
+
+/* ---------- Page Title ---------- */
+.judul {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--pa-primary);
+  margin: 0 0 20px 0;
+  padding: 16px 24px;
+  position: relative;
+  z-index: 1;
+}
+.judul a { color: inherit; text-decoration: none; }
+.judul a:hover { text-decoration: underline; color: var(--pa-teal); }
+
+/* ---------- Data Input Container ---------- */
+.data-input {
+  background: var(--pa-card);
+  border-radius: var(--pa-radius);
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: var(--pa-shadow);
+  border: 1px solid var(--pa-border);
+  width: 100%;
+}
+.data-input fieldset {
+  border: 1px solid var(--pa-border);
+  border-radius: var(--pa-radius);
+  padding: 20px 24px 12px;
+  background: var(--pa-card);
+}
+.data-input legend {
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  font-family: var(--pa-font) !important;
+  color: var(--pa-primary) !important;
+  padding: 0 12px;
+  margin-bottom: 12px;
+}
+.data-input .field-group { margin: 16px 0; }
+
+/* Form grid layout - replaces table layout */
+.form-grid { display: flex; gap: 24px; }
+.form-col { flex: 1; min-width: 0; }
+.form-col label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: #475569;
+  margin-bottom: 6px;
+  margin-top: 10px;
+}
+.form-col span {
+  display: block;
+  font-size: 13px;
+  padding: 0 0 6px 0;
+  color: #1e293b;
+  font-weight: 500;
+  border-bottom: 1px solid #f1f5f9;
+  min-height: 1.6em;
+}
+
+/* Asuransi list styling */
+.data-input .asuransi-list {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13px;
+  color: #64748b;
+}
+.data-input .asuransi-list li { padding-bottom: 2px; }
+
+/* Form grid layout - replaces table layout */
+.form-grid {
+  display: flex;
+  gap: 24px;
+}
+.form-col {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Data input form controls inside grid */
+.form-col .form-control,
+.form-col .form-select {
+  margin-top: 4px;
+}
+
+/* Responsive form grid */
+@media (max-width: 768px) {
+  .form-grid {
+    flex-direction: column;
+    gap: 0;
+  }
+}
+
+/* ---------- Card Components ---------- */
+.card {
+  position: relative;
+  border: 1px solid var(--pa-border);
+  border-radius: var(--pa-radius);
+  background: var(--pa-card);
+  box-shadow: var(--pa-shadow);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+.card:hover {
+  box-shadow: var(--pa-shadow-md);
+}
+.card-header { padding: 16px 20px; }
+.card-body   { padding: 20px; }
+
+/* ---------- Accordion ---------- */
+.card.accordion {
+  background: var(--pa-card) !important;
+  color: #334155 !important;
+  text-align: left !important;
+  text-transform: none !important;
+  font-weight: 600 !important;
+  font-size: 14px;
+  padding: 14px 16px !important;
+  border-radius: var(--pa-radius);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  word-break: break-word;
+  user-select: none;
+  border: 1px solid var(--pa-border);
+  box-shadow: var(--pa-shadow);
+}
+.card.accordion:hover {
+  background: #f8fafc !important;
+  border-color: #cbd5e1;
+  box-shadow: var(--pa-shadow-md);
+}
+.card.accordion.active {
+  background: #f1f5f9 !important;
+  border-color: var(--pa-teal);
+  color: var(--pa-primary) !important;
+}
+
+.card.accordion.active::after {
+  content: "▼";
+  position: static;
+  float: right;
+  color: var(--pa-teal);
+  font-size: 11px;
+  font-weight: 700;
+  transform: none;
+  top: auto;
+  right: auto;
+}
+
+.card.accordion center {
+  display: block;
+  text-align: left;
+  width: 100%;
+}
+.card.accordion h4 {
+  margin: 0 !important;
+  color: inherit !important;
+  font-size: 14px !important;
+  line-height: 1.4;
+  font-weight: 600 !important;
+}
+.card.accordion h4 b {
+  color: inherit !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+}
+
+/* ---------- Panel ---------- */
+.panel {
+  padding: 20px;
+  background-color: var(--pa-card);
+  display: none;
+  overflow: hidden;
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid var(--pa-border);
+  border-top: none;
+  border-radius: 0 0 var(--pa-radius) var(--pa-radius);
+  box-shadow: var(--pa-shadow);
+}
+
+.panel .exam-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px 16px;
+}
+
+.panel .exam-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #334155;
+  padding: 4px 0;
+}
+.panel .exam-item input[type="checkbox"] {
+  margin-top: 3px;
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: var(--pa-success);
+}
+.panel .exam-item label { 
+  cursor: pointer; 
+  color: #334155;
+  font-weight: 500;
+}
+.panel .exam-item i { 
+  color: #dc2626; 
+  font-style: italic; 
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* ---------- Note after fieldset ---------- */
+.data-input + i, .data-input i {
+  display: block;
+  font-size: 12px;
+  color: #64748b;
+  font-style: italic;
+  padding: 8px 4px 4px;
+  margin-bottom: 4px;
+}
+
+/* ---------- Exam Grid Wrapper ---------- */
+.container-fluid.p-5 {
+  padding: 0;
+  margin-top: 8px;
+}
+
+/* ---------- Exam Grid (Accordion Buttons) ---------- */
+.exam-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 20px 0;
+}
+
+@media (max-width: 1024px) {
+  .exam-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 640px) {
+  .exam-grid { grid-template-columns: 1fr; }
+}
+
+/* ---------- Diagnosis Section ---------- */
+.diagnosa-section {
+  margin-top: 24px;
+  clear: both;
+  background: var(--pa-card);
+  padding: 24px;
+  border-radius: var(--pa-radius);
+  border: 1px solid var(--pa-border);
+  box-shadow: var(--pa-shadow);
+}
+.diagnosa-section .form-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--pa-primary);
+  margin-bottom: 10px;
+  display: block;
+}
+.diagnosa-section textarea { 
+  width: 100%; 
+  min-height: 120px; 
+  resize: vertical;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ---------- PA Card ---------- */
+.card-pa {
+  position: relative;
+  border: 2px dashed #cbd5e1;
+  border-radius: 12px;
+  background: var(--pa-card);
+  padding: 40px 24px 24px !important;
+  box-shadow: var(--pa-shadow);
+}
+.card-pa-header {
+  position: absolute;
+  top: -14px;
+  left: 24px;
+  z-index: 10;
+}
+.badge-pa {
+  display: inline-block;
+  background: var(--pa-success);
+  color: #fff;
+  padding: 8px 24px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  box-shadow: var(--pa-shadow-md);
+}
+
+/* ---------- Alerts ---------- */
+.alert-info {
+  font-size: 13px;
+  color: #475569;
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid var(--pa-teal);
+  padding: 14px 18px;
+  border-radius: var(--pa-radius);
+  margin-bottom: 16px;
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+/* ---------- Forms ---------- */
+.form-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #475569;
+  margin-bottom: 8px;
+  letter-spacing: 0.01em;
+}
+.form-control, .form-select {
+  width: 100% !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: var(--pa-radius) !important;
+  padding: 10px 14px !important;
+  font-size: 14px !important;
+  color: #334155 !important;
+  background: #fff !important;
+  font-family: inherit !important;
+  font-weight: 500 !important;
+  float: none !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  transition: all 0.2s ease;
+  box-shadow: var(--pa-shadow);
+}
+.form-control:hover, .form-select:hover {
+  border-color: #cbd5e1 !important;
+}
+.form-control:focus, .form-select:focus {
+  border-color: var(--pa-teal) !important;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(95, 158, 160, 0.1);
+}
+textarea.form-control { 
+  resize: vertical; 
+  min-height: 100px;
+  line-height: 1.6;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: var(--pa-radius);
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  box-shadow: var(--pa-shadow);
+  font-family: inherit;
+  letter-spacing: 0.01em;
+}
+.btn:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--pa-shadow-md);
+}
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn-success {
+  background: var(--pa-success);
+  color: #fff;
+}
+.btn-success:hover {
+  background: #15803d;
+}
+
+.btn-outline-secondary {
+  background: #fff;
+  color: #475569;
+  border: 1px solid #e2e8f0;
+}
+.btn-outline-secondary:hover {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+}
+
+/* ---------- Checkbox / Radio ---------- */
+.form-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #475569;
+  cursor: pointer;
+  margin-right: 16px;
+  padding: 6px 0;
+}
+.form-check input[type="checkbox"],
+.form-check input[type="radio"] {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  cursor: pointer;
+  accent-color: var(--pa-success);
+}
+
+/* ---------- Badge ---------- */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  vertical-align: middle;
+  line-height: 1.4;
+}
+.badge-secondary { 
+  background: #e2e8f0; 
+  color: #475569; 
+}
+
+/* ---------- Misc ---------- */
+.hr-light { 
+  border: none; 
+  border-top: 1px solid #e2e8f0; 
+  margin: 20px 0; 
+}
+
+/* ---------- Action Buttons ---------- */
+.field-group {
+  margin: 32px 0 20px;
+  padding: 20px 0;
+  clear: both;
+  border-top: 1px solid var(--pa-border);
+}
+#simpan_hide { 
+  display: flex; 
+  gap: 12px; 
+  flex-wrap: wrap;
+  align-items: center;
+}
+#simpan_hide .btn { 
+  margin: 0;
+  min-width: 140px;
+}
+.tombol {
+  padding: 12px 24px;
+  border-radius: var(--pa-radius);
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid #e2e8f0;
+  background: #fff;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  box-shadow: var(--pa-shadow);
+  font-family: inherit;
+}
+.tombol:hover {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+  box-shadow: var(--pa-shadow-md);
+}
+
+/* ---------- Statistik Cards ---------- */
+.stat-card {
+  background: var(--pa-card);
+  border: 1px solid var(--pa-border);
+  border-radius: var(--pa-radius);
+  padding: 24px;
+  box-shadow: var(--pa-shadow);
+  transition: all 0.2s ease;
+}
+.stat-card:hover {
+  box-shadow: var(--pa-shadow-md);
+  transform: translateY(-2px);
+}
+.stat-card .stat-value {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--pa-primary);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+.stat-card .stat-label {
+  font-size: 14px;
+  color: #64748b;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ---------- Dashboard Grid ---------- */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin: 24px 0;
+}
+
+@media (max-width: 1200px) {
+  .dashboard-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 640px) {
+  .dashboard-grid { grid-template-columns: 1fr; }
+}
+
+/* ---------- Spacing Utilities ---------- */
+.mt-2 { margin-top: 8px !important; }
+.mt-3 { margin-top: 16px !important; }
+.mt-4 { margin-top: 24px !important; }
+.mb-2 { margin-bottom: 8px !important; }
+.mb-4 { margin-bottom: 24px !important; }
+.gap-3 { gap: 16px !important; }
+
+/* Card PA container override */
+.card-pa-wrapper { margin-top: 30px; }
+
+/* PA obstetri & riwayat rows */
+.pa-ob .row.g-2, .pa-riwayat-row { margin-top: 8px; }
+
+/* ---------- Mega Menu / Navigasi (kembali ke styling bawaan) ---------- */
+.leafribbon,
+.leafribbon *,
+.assetnav,
+.assetnav *,
+.asseticon,
+.asseticon *,
+.mainmodule,
+.mainmodule *,
+.limitmodulebox,
+.limitmodulebox * {
+  font-family: "Open Sans", sans-serif !important;
+  font-size: 11px !important;
+  font-weight: normal !important;
+  color: inherit;
+}
+.leafribbon center {
+  font-size: 10pt !important;
+}
+.asseticon li center p {
+  font-weight: 100 !important;
+}
+
+/* ---------- Override External CSS (base.css / workspace.css) ---------- */
+/* Body override — workspace.css sets 11px Open Sans !important
+   with body:not(.container):not(.container-fluid) = specificity 0,1,2 */
+body:not(.container):not(.container-fluid) {
+  font-family: var(--pa-font) !important;
+  font-size: var(--pa-body-size) !important;
+  color: #334155 !important;
+}
+
+/* Universal * { font-size: 10pt } override inside our sections */
+.card-pa, .card-pa *,
+.data-input, .data-input *,
+.diagnosa-section, .diagnosa-section *,
+.field-group, .field-group * {
+  font-size: inherit;
+}
+
+/* Neutralize float/min-width from base.css on form controls */
+.card-pa .form-label,
+.card-pa label {
+  float: none !important;
+  width: auto !important;
+  clear: none !important;
+  white-space: normal !important;
+}
+
+.card-pa span {
+  float: none !important;
+  font-size: inherit !important;
+}
+
+.card-pa .form-control,
+.card-pa .form-select {
+  float: none !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  border: 1px solid #e2e8f0 !important;
+  font-family: inherit !important;
+  font-weight: 500 !important;
+  font-size: 14px !important;
+  box-sizing: border-box !important;
+}
+
+.card-pa fieldset {
+  font-family: inherit !important;
+}
+
+.card-pa textarea.form-control {
+  min-height: 100px !important;
+}
+
+/* Override .data-input label float for our form */
+.data-input .form-label {
+  float: none !important;
+  width: auto !important;
+  display: block !important;
+  clear: none !important;
+  white-space: normal !important;
+}
+
+.data-input input[type=text].form-control,
+.data-input input[type=number].form-control,
+.data-input textarea.form-control,
+.data-input select.form-select {
+  float: none !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+}
+
+/* #dalam / #luar container spacing */
+#dalam, #luar {
+  margin: 12px 0;
+  width: 100%;
+}
+#dalam input, #luar input {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* Override base.css submit/button margins for .data-input */
+.data-input input[type=submit],
+.data-input input[type=button] {
+  margin-top: 0 !important;
+}
+
+/* ---------- Utility ---------- */
+.pa-hf { margin-top: 4px; }
+.pa-field-inactive { opacity: .45; pointer-events: none; transition: opacity .25s; }
+
+/* ---------- Responsive Breakpoints ---------- */
+@media (max-width: 1024px) {
+  .row-cols-4 > * { flex: 0 0 50%; max-width: 50%; }
+  .data-input table,
+  .data-input tbody,
+  .data-input tr {
+    display: block;
+    width: 100%;
+  }
+  .data-input td {
+    display: block;
+    width: 100% !important;
+    padding: 8px 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .row > * {
+    flex: 0 0 100% !important;
+    max-width: 100% !important;
+    margin-bottom: 16px;
+  }
+  .row-cols-2 > * {
+    flex: 0 0 100% !important;
+    max-width: 100% !important;
+  }
+  .col-1  { flex: 0 0 25% !important; max-width: 25% !important; }
+  .card.accordion {
+    font-size: 13px;
+    padding: 12px !important;
+  }
+  .card.accordion h4 {
+    font-size: 13px !important;
+  }
+  .card-pa {
+    padding: 28px 16px 16px !important;
+    margin-top: 24px !important;
+  }
+  .card-pa-header {
+    left: 16px;
+  }
+  .data-input {
+    padding: 16px;
+  }
+  .data-input fieldset {
+    padding: 12px;
+  }
+  .exam-grid {
+    gap: 10px;
+  }
+  #dalam input[type=text],
+  #luar input[type=text] {
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 640px) {
+  .row-cols-1 > * { flex: 0 0 100%; max-width: 100%; }
+  .col-1 { flex: 0 0 100% !important; max-width: 100% !important; }
+  .btn { 
+    width: 100% !important; 
+    margin: 8px 0 !important; 
+    padding: 14px !important;
+  }
+  .judul {
+    font-size: 18px !important;
+    padding: 14px !important;
+  }
+  .badge-pa {
+    font-size: 11px;
+    padding: 6px 16px;
+  }
+  textarea.form-control {
+    min-height: 80px;
+  }
+  .pa-ob .row {
+    flex-wrap: wrap;
+  }
+  .pa-ob .col-1, .pa-ob .col-2, .pa-ob .col-3 {
+    flex: 0 0 50% !important;
+    max-width: 50% !important;
+  }
+  .pa-ob .col-1 {
+    flex: 0 0 100% !important;
+    max-width: 100% !important;
+  }
+  .form-check {
+    margin-right: 10px;
+    font-size: 13px;
+  }
+  .stat-card .stat-value {
+    font-size: 24px;
+  }
+}
