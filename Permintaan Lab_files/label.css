@@ -1,0 +1,180 @@
+/* .ribbon * { */
+
+/* @font-face {
+    font-family: 'Oswald';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Oswald '), local('Oswald'), url('yanone.woff') format('woff')
+} */
+
+/* @font-face {
+    font-family: 'Oswald';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Oswald '), local('Oswald'), url('yanone.woff') format('woff')
+} */
+
+/* body {
+    margin: 0;
+    font: 11px tahoma, arial, verdana lighter !important;
+    overflow-x: hidden
+} */
+
+/* small {
+    z-index: 100;
+    background: url('../images/small.gif') no-repeat;
+    padding: 8px 10px 7px 10px;
+    color: #fff;
+    opacity: 0.9;
+    font: 10px tahoma;
+    visibility: hidden;
+    -moz-border-radius: 3px;
+    -webkit-border-radius: 3px
+} */
+
+/* a {
+    text-decoration: none
+} */
+
+/* h1, h2, h3 {
+    font-family: Arial, Tahoma, "Lucida Sans Unicode"
+} */
+
+/* h1 {
+    font-size: 20px
+} */
+
+/* fieldset {
+    border: 1px solid #edf2f6;
+    padding: 10px 5px;
+    margin: 5px 0
+} */
+
+/* legend {
+    font: 11px arial, tahoma, verdana;
+    padding: 0 3px;
+    color: #333;
+    font-weight: bold
+} */
+
+
+/* --Form Contents-- */
+/* label {
+    clear: both;
+    float: left;
+    width: 100px;
+    padding: 6px 0;
+    margin: 0 0 5px 10px
+} */
+
+/* label.w150 {
+    width: 150px
+} */
+
+/* label.w50 {
+    width: 50px
+} */
+
+/* label.con {
+    float: left !important;
+    clear: none !important;
+    width: 30px !important
+} */
+
+
+/* } */
+
+
+@font-face {
+    font-family: 'Oswald';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Oswald '), local('Oswald'), url('yanone.woff') format('woff')
+}
+
+@font-face {
+    font-family: 'Oswald';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Oswald '), local('Oswald'), url('yanone.woff') format('woff')
+}
+
+body {
+    margin: 0;
+    font: 11px tahoma, arial, verdana lighter !important;
+    overflow-x: hidden
+}
+
+small {
+    z-index: 100;
+    background: url('../images/small.gif') no-repeat;
+    padding: 8px 10px 7px 10px;
+    color: #fff;
+    opacity: 0.9;
+    font: 10px tahoma;
+    visibility: hidden;
+    -moz-border-radius: 3px;
+    -webkit-border-radius: 3px
+}
+
+a {
+    text-decoration: none
+}
+
+h1, h2, h3 {
+    font-family: Arial, Tahoma, "Lucida Sans Unicode"
+}
+
+h1 {
+    font-size: 20px
+}
+
+fieldset {
+    border: 1px solid #edf2f6;
+    padding: 10px 5px;
+    margin: 5px 0
+}
+
+legend {
+    font: 11px arial, tahoma, verdana;
+    padding: 0 3px;
+    color: #333;
+    font-weight: bold
+}
+
+
+/* --Form Contents-- */
+label {
+    clear: both;
+    float: left;
+    width: 100px;
+    padding: 6px 0;
+    margin: 0 0 5px 10px
+}
+
+label.w150 {
+    width: 150px
+}
+
+label.w50 {
+    width: 50px
+}
+
+label.con {
+    float: left !important;
+    clear: none !important;
+    width: 30px !important
+}
+
+.data-input fieldset label + span,
+.data-input fieldset label + span + span,
+.data-input fieldset label + span + span + span,
+.data-input fieldset label + span + span + span + span {
+    /* font-size: 20px !important; */
+    /*padding: 6px !important;*/
+    margin: 8px !important;
+    margin-left: 0 !important;
+}
+
+
+

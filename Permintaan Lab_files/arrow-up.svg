@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?> <!-- Created with Vectornator (http://vectornator.io/) --><!DOCTYPE svg PUBLIC
+        "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg height="100%" stroke-miterlimit="10"
+     style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1"
+     viewBox="0 0 451.847 451.846" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg"
+     xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<metadata>
+<vectornator:setting key="IsTimeLapseWatermarkDisabled" value="false"/>
+    <vectornator:setting key="UndoHistoryDisabled" value="true"/>
+    <vectornator:setting key="VNDimensionsVisible" value="true"/>
+    <vectornator:setting key="VNSnapToGuides" value="true"/>
+    <vectornator:setting key="WDCMYKEnabledKey" value="false"/>
+    <vectornator:setting key="WDDisplayWhiteBackground" value="false"/>
+    <vectornator:setting key="WDDynamicGuides" value="false"/>
+    <vectornator:setting key="WDGuidesVisible" value="true"/>
+    <vectornator:setting key="WDIsolateActiveLayer" value="false"/>
+    <vectornator:setting key="WDOutlineMode" value="false"/>
+    <vectornator:setting key="WDRulersVisible" value="true"/>
+    <vectornator:setting key="WDSnapToEdges" value="false"/>
+    <vectornator:setting key="WDSnapToGrid" value="false"/>
+    <vectornator:setting key="WDSnapToPoints" value="false"/>
+    <vectornator:setting key="WDUnits" value="Pixels"/>
+</metadata>
+    <defs/>
+    <g id="Untitled" vectornator:layerName="Untitled">
+<path d="M248.292 106.406L442.573 300.696C454.938 313.055 454.938 333.087 442.573 345.44C430.219 357.794 410.182 357.794 397.829 345.44L225.923 173.529L54.018 345.44C41.658 357.794 21.623 357.794 9.27 345.44C-3.089 333.086-3.089 313.049 9.27 300.69L203.554 106.4C209.734 100.226 217.825 97.141 225.923 97.141C234.018 97.141 242.115 100.232 248.292 106.406Z"
+      fill="#ffffff" fill-rule="evenodd" opacity="1" stroke="none"/>
+</g>
+</svg>

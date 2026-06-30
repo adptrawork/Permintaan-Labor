@@ -1,0 +1,239 @@
+#searchBox {
+    text-align: center;
+    padding: 10px;
+    border-bottom: solid 1px #fff;
+}
+
+#searchBox input {
+    float: none !important;
+    border: solid 1px #ccc;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 12pt;
+    width: 400px;
+    margin: 0 auto;
+    height: 20px;
+}
+
+/*=====START CSS DIALOG ANTRIAN==========*/
+#tableantrian td:hover {
+    background-color: #7bc4e2;
+}
+
+.ui-icon-closethick {
+    float: right;
+    margin: 10px;
+}
+
+.ui-dialog-title {
+    float: left;
+    margin: 10px;
+    font-family: Trebuchet MS;
+    font-size: 12px;
+}
+
+.ui-resizable-handle,
+.ui-resizable-se {
+    float: right;
+}
+
+#dialog {
+    padding: 0;
+    margin: 0;
+    overflow: scroll;
+    overflow-x: hidden;
+}
+
+#dialog_unit {
+    padding: 0;
+    margin: 0;
+    overflow: scroll;
+    overflow-x: hidden;
+}
+
+#notifikasi_ri_modal {
+    padding: 0;
+    margin: 0;
+    overflow: scroll;
+    overflow-x: hidden;
+}
+
+#notifikasi_obat_modal {
+    padding: 0;
+    margin: 0;
+    overflow: scroll;
+    overflow-x: hidden;
+}
+
+#antrian-notifikasi tr {
+    padding: 0;
+    margin: 0;
+    height: 5px;
+}
+
+#dialog_footer {
+    height: 20px;
+}
+
+#notifikasi_ri_modal_footer {
+    height: 20px;
+}
+
+#notifikasi_obat_modal_footer {
+    height: 20px;
+}
+
+.w1 {
+    background-color: #E8E8E8;
+    width: 15px;
+}
+
+.w2 {
+    background-color: #f3eedd;
+    width: 15px;
+    border-right: 1px;
+}
+
+.w3 {
+    background-color: #e3bfd7;
+    width: 15px;
+}
+
+.w4 {
+    background-color: #c4dec9;
+    width: 15px;
+}
+
+.w5 {
+    background-color: #bde7f4;
+    width: 15px;
+}
+
+.o1 {
+    background-color: #d5e1df;
+    width: 15px;
+}
+
+.o2 {
+    background-color: #b5e7a0;
+    width: 15px;
+}
+
+.o3 {
+    background-color: #f7786b;
+    width: 15px;
+}
+
+
+.comand_help {
+    padding-right: 10px;
+    font-family: Trebuchet MS;
+    font-size: 12px;
+}
+
+#notif-unit {
+    background-color: #f3f3f3 !important;
+    color: #809295 !important;
+    text-decoration: none;
+    font-weight: bold !important;
+    padding: 15px 26px;
+    position: relative;
+    display: inline-block;
+    border-radius: 20px;
+}
+
+.notification:hover {
+    background: red;
+}
+
+.notification .badge {
+    position: absolute;
+    top: -10px;
+    left: -10px;
+    padding: 5px 10px;
+    border-radius: 50%;
+    background: #cccccc;
+    color: white;
+}
+
+.modalnotif {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    /* Stay in place */
+    z-index: 1;
+    /* Sit on top */
+    margin-top: 100px;
+    /* Location of the box */
+    padding: 0px;
+    right: 0;
+    top: 0;
+    width: 300px;
+    /* Full width */
+    /* Full height */
+    max-height: 400px;
+    overflow: auto;
+    /* Enable scroll if needed */
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+/* Modal Content */
+.modalnotif-content {
+    background-color: #fefefe;
+    margin: 0;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+}
+
+/* The Close Button */
+.closenotif {
+    color: #aaaaaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.closenotif:hover,
+.closenotif:focus {
+    color: #000;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.modal-medium {
+    margin-top: 40px;
+}
+
+/* #notif-body {} */
+
+#notif-unit-aktif {
+    list-style-type: none;
+    padding: 0;
+}
+
+#notif-unit-aktif>li {
+    background-color: #0ff;
+    padding: 2px 5px;
+    margin: 2px 5px;
+    font-size: 10pt;
+    border-radius: 4px;
+}
+
+#notif-unit-terbaca {
+    list-style-type: none;
+    padding: 0;
+}
+
+#notif-unit-terbaca>li {
+    padding: 2px 5px;
+    margin: 2px 5px;
+    font-size: 10pt;
+    border-radius: 4px;
+}
+
+#closenotif {
+    float: left;
+    font-size: 15pt;
+    margin-left: 5px;
+}
